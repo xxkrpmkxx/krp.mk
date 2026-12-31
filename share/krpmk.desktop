@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=KRP.MK
+GenericName=Radio & Intelligence
+GenericName[sv]=Radio och underrättelser
+Comment=Explore satellites, radio, earthquakes and cyber incidents from open sources
+Comment[sv]=Utforska satelliter, radio, jordbävningar och cyberincidenter från öppna källor
+Exec=krpmk
+Icon=krpmk
+Terminal=false
+Categories=Education;
+Keywords=osint;satellite;radio;cyber;spectrum;globe;map;
+StartupWMClass=chrome-127.0.0.1__-Default

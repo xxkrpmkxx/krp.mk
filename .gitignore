@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+apps/web/public/cesium/
+tests/fixtures/*.json
+tests/fixtures/*.xml
+tests/e2e/shots/

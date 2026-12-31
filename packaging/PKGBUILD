@@ -1,0 +1,22 @@
+# For omacom/omarchy-pkgs or the AUR once there is a public release. Run updpkgsums first.
+pkgname=krpmk
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Explore satellites, radio, earthquakes and cyber incidents from open sources'
+arch=('any')
+url='https://github.com/xxkrpmkxx/krp.mk'
+license=('AGPL-3.0-or-later')
+depends=('curl' 'hicolor-icon-theme' 'python' 'python-defusedxml' 'python-fastapi' 'python-httpx' 'python-python-multipart' 'python-websockets' 'uvicorn')
+makedepends=('nodejs' 'npm')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "krp.mk-$pkgver"
+  bin/build
+}
+
+package() {
+  cd "krp.mk-$pkgver"
+  DESTDIR="$pkgdir" bin/install --prefix /usr --system-python
+}

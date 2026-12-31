@@ -1,0 +1,32 @@
+#!/bin/bash
+# Installs for this user: bin/install [--prefix DIR] [--system-python]
+# A package uses DESTDIR and --system-python, with Python's libraries from pacman.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+prefix=$HOME/.local
+system=false
+while (($#)); do
+  case $1 in
+    --prefix) prefix=$2; shift 2 ;;
+    --system-python) system=true; shift ;;
+    *) echo "Usage: bin/install [--prefix DIR] [--system-python]" >&2; exit 1 ;;
+  esac
+done
+[[ -f apps/web/dist/index.html ]] || bin/build
+to=${DESTDIR:-}$prefix
+mkdir -p "$to/lib/krpmk"
+# Only what an earlier install put here is replaced.
+rm -rf "$to/lib/krpmk/krpmk"
+cp -r services/api/krpmk "$to/lib/krpmk/krpmk"
+find "$to/lib/krpmk/krpmk" -name __pycache__ -prune -exec rm -rf {} +
+cp -r apps/web/dist "$to/lib/krpmk/krpmk/web"
+if ! $system; then
+  UV_PROJECT_ENVIRONMENT="$to/lib/krpmk/venv" uv sync --quiet --project services/api --frozen --no-dev --no-install-project
+fi
+install -Dm755 bin/krpmk "$to/bin/krpmk"
+install -Dm644 share/krpmk.desktop "$to/share/applications/krpmk.desktop"
+install -Dm644 apps/web/public/icon.svg "$to/share/icons/hicolor/scalable/apps/krpmk.svg"
+install -Dm644 LICENSE "$to/share/licenses/krpmk/LICENSE"
+# A launcher started before ~/.local/bin was on its path still finds it.
+$system || sed -i "s|^Exec=krpmk|Exec=$prefix/bin/krpmk|" "$to/share/applications/krpmk.desktop"
+echo "Installed in $to. Start it with: krpmk"

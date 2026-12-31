@@ -1,0 +1,66 @@
+#!/bin/bash
+# Opens KRP.MK. The local server starts when it's needed and stops by itself
+# a while after the last window has closed, so nothing is fetched in between.
+
+set -uo pipefail
+
+port=${KRPMK_PORT:-47808}
+url="http://127.0.0.1:$port/"
+home=$(dirname "$(readlink -f "$0")")/../lib/krpmk
+python=$home/venv/bin/python
+[[ -x $python ]] || python=/usr/bin/python3
+
+ours() { curl -sf --max-time 2 "${url}api/status" 2>/dev/null | grep -q '"app":"krpmk"'; }
+
+say() {
+  echo "krpmk: $1" >&2
+  if [[ ! -t 2 ]] && command -v notify-send >/dev/null; then notify-send -a KRP.MK "KRP.MK" "$1"; fi
+}
+
+serve() { cd "$home" && exec env PYTHONPATH="$home" KRPMK_PORT="$port" "$python" -m krpmk "$@"; }
+
+# A server from before an update would go on showing the old version.
+outdated() {
+  local unit=krpmk-$port.service since
+  systemctl --user show "$unit" -p ExecStart 2>/dev/null | grep -qF "$(readlink -f "$0") serve" || return 1
+  since=$(systemctl --user show "$unit" -p ActiveEnterTimestamp --value --timestamp=unix 2>/dev/null)
+  [[ $since == @* ]] && ((${since#@} < $(stat -c %Z "$home/krpmk")))
+}
+
+start() {
+  outdated && systemctl --user stop "krpmk-$port.service"
+  ours && return
+  if curl -s --max-time 2 -o /dev/null "$url"; then
+    say "Another program is using port $port. Set KRPMK_PORT to a free one."
+    return 1
+  fi
+  if command -v systemd-run >/dev/null && systemctl --user is-system-running 2>/dev/null | grep -qE 'running|degraded'; then
+    systemctl --user reset-failed "krpmk-$port.service" 2>/dev/null
+    systemd-run --user --quiet --collect --unit="krpmk-$port" --description="KRP.MK local server" \
+      --setenv=KRPMK_PORT="$port" -- "$(readlink -f "$0")" serve --idle-exit 900
+  else
+    setsid "$(readlink -f "$0")" serve --idle-exit 900 >/dev/null 2>&1 </dev/null &
+  fi
+  for _ in {1..75}; do ours && return; sleep 0.2; done
+  say "The local server didn't start. See: journalctl --user -u krpmk-$port"
+  return 1
+}
+
+open_window() {
+  if command -v omarchy-launch-or-focus-webapp >/dev/null; then
+    exec omarchy-launch-or-focus-webapp "$(omarchy-webapp-window-class "$url")" "$url"
+  fi
+  for browser in chromium google-chrome-stable brave; do
+    command -v "$browser" >/dev/null && exec "$browser" --app="$url"
+  done
+  exec xdg-open "$url"
+}
+
+case ${1:-open} in
+  open) start && open_window ;;
+  serve) shift; serve "$@" ;;
+  stop) systemctl --user stop "krpmk-$port.service" 2>/dev/null; ours && { say "It was started another way, so stop it there."; exit 1; }; exit 0 ;;
+  status) if ours; then echo "running at $url"; else echo "not running"; exit 3; fi ;;
+  --version) cd "$home" && PYTHONPATH="$home" "$python" -c 'from krpmk.config import VERSION; print(VERSION)' ;;
+  *) echo "Usage: krpmk [open | serve | stop | status | --version]"; [[ $1 == -h || $1 == --help ]] ;;
+esac

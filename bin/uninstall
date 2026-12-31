@@ -1,0 +1,11 @@
+#!/bin/bash
+# Takes away what bin/install put there. What you saved stays in ~/.local/share/krpmk.
+set -euo pipefail
+prefix=${1:-$HOME/.local}
+# Another copy's server is left running.
+if systemctl --user show "krpmk-${KRPMK_PORT:-47808}" -p ExecStart 2>/dev/null | grep -qF "$prefix/bin/krpmk"; then
+  "$prefix/bin/krpmk" stop || true
+fi
+rm -rf "$prefix/lib/krpmk" "$prefix/share/licenses/krpmk"
+rm -f "$prefix/bin/krpmk" "$prefix/share/applications/krpmk.desktop" "$prefix/share/icons/hicolor/scalable/apps/krpmk.svg"
+echo "Removed. Your data is still in ${XDG_DATA_HOME:-$HOME/.local/share}/krpmk"

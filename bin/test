@@ -1,0 +1,17 @@
+#!/bin/bash
+# Everything the tests need is made up here; no source is asked for anything.
+set -uo pipefail
+cd "$(dirname "$0")/.."
+root=$PWD
+[[ -f apps/web/dist/index.html ]] || bin/build >/dev/null || exit 1
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+(cd services/api && uv run --quiet pytest -q) >"$logs/api" 2>&1 & api=$!
+(cd apps/web && "$root/bin/node" npm exec -- tsc --noEmit && "$root/bin/node" npm test --silent) >"$logs/web" 2>&1 & web=$!
+bin/test-browser >"$logs/browser" 2>&1 & browser=$!
+failed=0
+for part in api web browser; do
+  if wait "${!part}"; then echo "== $part: passed"; else echo "== $part: FAILED"; failed=1; fi
+  tail -n 25 "$logs/$part"
+done
+exit $failed

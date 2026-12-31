@@ -1,0 +1,21 @@
+{
+  "SE": {"name": "CERT-SE", "url": "https://www.cert.se/"},
+  "FR": {"name": "CERT-FR (ANSSI)", "url": "https://www.cert.ssi.gouv.fr/"},
+  "US": {"name": "CISA", "url": "https://www.cisa.gov/"},
+  "GB": {"name": "National Cyber Security Centre", "url": "https://www.ncsc.gov.uk/"},
+  "DE": {"name": "CERT-Bund (BSI)", "url": "https://www.bsi.bund.de/"},
+  "NL": {"name": "NCSC-NL", "url": "https://www.ncsc.nl/"},
+  "NO": {"name": "NCSC Norway (NSM)", "url": "https://nsm.no/"},
+  "FI": {"name": "NCSC-FI (Traficom)", "url": "https://www.kyberturvallisuuskeskus.fi/"},
+  "IE": {"name": "NCSC Ireland", "url": "https://www.ncsc.gov.ie/"},
+  "CH": {"name": "National Cyber Security Centre", "url": "https://www.ncsc.admin.ch/"},
+  "AU": {"name": "Australian Cyber Security Centre", "url": "https://www.cyber.gov.au/"},
+  "CA": {"name": "Canadian Centre for Cyber Security", "url": "https://www.cyber.gc.ca/"},
+  "NZ": {"name": "National Cyber Security Centre", "url": "https://www.ncsc.govt.nz/"},
+  "JP": {"name": "JPCERT/CC", "url": "https://www.jpcert.or.jp/"},
+  "PL": {"name": "CERT Polska", "url": "https://cert.pl/"},
+  "UA": {"name": "CERT-UA", "url": "https://cert.gov.ua/"},
+  "BE": {"name": "Centre for Cybersecurity Belgium", "url": "https://ccb.belgium.be/"},
+  "ES": {"name": "INCIBE-CERT", "url": "https://www.incibe.es/"},
+  "IT": {"name": "CSIRT Italia (ACN)", "url": "https://www.acn.gov.it/"}
+}

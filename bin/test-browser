@@ -1,0 +1,13 @@
+#!/bin/bash
+# Drives the built interface in a real browser, on invented data and a server of its own.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+root=$PWD
+KRPMK_DATA=$(mktemp -d)
+export KRPMK_DATA
+port=${KRPMK_TEST_PORT:-47811}
+(cd services/api && uv run --quiet python "$root/tests/e2e/stock.py")
+(cd services/api && exec uv run --quiet python -m krpmk --port "$port" --no-sync) & server=$!
+trap 'kill $server 2>/dev/null || true; wait $server 2>/dev/null || true; rm -rf "$KRPMK_DATA"' EXIT
+for _ in {1..60}; do curl -sf "http://127.0.0.1:$port/api/status" >/dev/null && break; sleep 0.2; done
+KRPMK_URL="http://127.0.0.1:$port" "$root/bin/node" node tests/e2e/flow.mjs

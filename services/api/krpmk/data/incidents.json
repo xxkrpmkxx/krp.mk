@@ -1,0 +1,2018 @@
+[
+ {
+  "id": "coop-sweden-kaseya-2021",
+  "title": "Coop Sweden store closures after the Kaseya VSA ransomware attack",
+  "organisation": "Coop Sverige",
+  "country": "SE",
+  "countries": [
+   "SE",
+   "US"
+  ],
+  "sector": "retail",
+  "type": "supply-chain",
+  "event_date": "2021-07-02",
+  "event_end": null,
+  "discovered_date": "2021-07-02",
+  "published_date": "2021-07-03",
+  "date_note": null,
+  "summary": "Checkouts at Coop stores across Sweden stopped working on the evening of 2 July 2021 after ransomware spread through Kaseya VSA, a remote management product used by Coop's checkout supplier Visma Esscom. Coop itself was not the target. Most of its roughly 800 stores stayed closed the next day, and technicians had to restore computers store by store.",
+  "consequences": [
+   "Both staffed and self-service checkouts stopped working",
+   "Most of about 800 Coop stores were closed on 3 July; about 500 were open again by 7 July",
+   "Apotek Hjärtat, the fuel chain St1 and the rail operator SJ also reported disruption",
+   "CISA described it as affecting managed service providers and their downstream customers worldwide"
+  ],
+  "technical": "Attackers exploited a vulnerability in internet-reachable, on-premises Kaseya VSA servers run by service providers, then used the management tool's trusted access to push ransomware to the customers' computers. The weakness was the combination of an exposed management server and broad trust in a single supplier tool.",
+  "cves": [
+   "CVE-2021-30116"
+  ],
+  "attack_techniques": [
+   {
+    "id": "T1190",
+    "name": "Exploit Public-Facing Application"
+   },
+   {
+    "id": "T1199",
+    "name": "Trusted Relationship"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "REvil (Sodinokibi) ransomware group",
+   "by": "Huntress Labs, reported by the media; the ransom demand appeared on the group's own blog",
+   "confidence": "reported",
+   "source_url": "https://www.bbc.com/news/technology-57707530"
+  },
+  "mitigations": [
+   "Keep remote management servers off the open internet and patch them quickly",
+   "Require multi-factor authentication and least privilege for supplier access",
+   "Separate customer and store environments so one management server cannot reach everything",
+   "Keep an offline or alternative payment method ready for checkout outages",
+   "Keep tested, offline backups and rebuild images for tills"
+  ],
+  "known_at": [
+   {
+    "date": "2021-07-02",
+    "text": "Coop checkouts began failing in the evening and some stores closed because they could not take payment.",
+    "source_url": "https://www.svt.se/nyheter/inrikes/it-attacken-mot-coop-detta-har-hant"
+   },
+   {
+    "date": "2021-07-03",
+    "text": "It was confirmed that the failure came from an attack on a supplier through Kaseya software; most Coop stores stayed closed.",
+    "source_url": "https://www.svt.se/nyheter/inrikes/it-attacken-mot-coop-detta-har-hant"
+   },
+   {
+    "date": "2021-07-05",
+    "text": "A USD 70 million ransom demand had been published on the REvil group's blog.",
+    "source_url": "https://www.svt.se/nyheter/inrikes/it-attacken-mot-coop-detta-har-hant"
+   },
+   {
+    "date": "2021-07-11",
+    "text": "Kaseya released a patch for on-premises VSA servers and began restoring its hosted service.",
+    "source_url": "https://www.cisa.gov/news-events/news/kaseya-ransomware-attack-guidance-affected-msps-and-their-customers"
+   }
+  ],
+  "sources": [
+   {
+    "title": "It-attacken mot Coop – detta har hänt",
+    "publisher": "SVT Nyheter",
+    "url": "https://www.svt.se/nyheter/inrikes/it-attacken-mot-coop-detta-har-hant",
+    "type": "news"
+   },
+   {
+    "title": "Kaseya Ransomware Attack: Guidance for Affected MSPs and their Customers",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/news/kaseya-ransomware-attack-guidance-affected-msps-and-their-customers",
+    "type": "official"
+   },
+   {
+    "title": "Swedish Coop supermarkets shut due to US ransomware cyber-attack",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/technology-57707530",
+    "type": "news"
+   },
+   {
+    "title": "CVE-2021-30116: credential leak and business logic flaw in Kaseya VSA",
+    "publisher": "DIVD CSIRT",
+    "url": "https://csirt.divd.nl/cves/CVE-2021-30116/",
+    "type": "report"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "tietoevry-sweden-2024",
+  "title": "Ransomware attack on a Tietoevry data centre in Sweden",
+  "organisation": "Tietoevry",
+  "country": "SE",
+  "countries": [
+   "SE"
+  ],
+  "sector": "it-services",
+  "type": "ransomware",
+  "event_date": "2024-01-19",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": "The attack took place during the night of 19-20 January 2024.",
+  "summary": "Part of one of Tietoevry's Swedish data centres was hit by ransomware during the night of 19-20 January 2024. The company isolated the affected platform, but services failed for many customers in business, higher education and the public sector. Tietoevry says most affected customer services were fully restored by mid-March.",
+  "consequences": [
+   "The Primula payroll and HR system used by universities and government agencies was unavailable",
+   "Region Uppsala's health care record system was affected",
+   "Cinema chain Filmstaden could not sell tickets online and Grangnården closed its stores",
+   "Over 90% of affected servers were restored from backup within four days, according to the company"
+  ],
+  "technical": "The attack encrypted virtualisation and management servers in a shared hosting platform. Tietoevry says it identified the most probable entry path but has not published technical details, so the initial access route is not public.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "Akira ransomware group",
+   "by": "Tietoevry (company confirmation, reported by BleepingComputer)",
+   "confidence": "reported",
+   "source_url": "https://www.bleepingcomputer.com/news/security/tietoevry-ransomware-attack-causes-outages-for-swedish-firms-cities/"
+  },
+  "mitigations": [
+   "Protect virtualisation and management servers with separate accounts and strong authentication",
+   "Isolate customer platforms from each other",
+   "Keep backups out of reach of the production environment and practise restoring them",
+   "As a customer: plan for manual operation when a hosting supplier is down"
+  ],
+  "known_at": [
+   {
+    "date": "2024-01-21",
+    "text": "Media reported outages at Swedish companies, universities and municipalities after the attack on the data centre.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/tietoevry-ransomware-attack-causes-outages-for-swedish-firms-cities/"
+   },
+   {
+    "date": "2024-01-22",
+    "text": "Tietoevry confirmed that the Akira ransomware group was behind the attack.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/tietoevry-ransomware-attack-causes-outages-for-swedish-firms-cities/"
+   },
+   {
+    "date": "2024-04-24",
+    "text": "Tietoevry published its conclusions: probable entry path identified, details withheld for security reasons.",
+    "source_url": "https://www.webwire.com/ViewPressRel.asp?aId=320924"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tietoevry: conclusions on the ransomware attack (press release)",
+    "publisher": "Tietoevry via WebWire",
+    "url": "https://www.webwire.com/ViewPressRel.asp?aId=320924",
+    "type": "company"
+   },
+   {
+    "title": "Tietoevry provides further context and clarity on the ransomware attack in Sweden (press release)",
+    "publisher": "Tietoevry via WebWire",
+    "url": "https://www.webwire.com/ViewPressRel.asp?aId=322585",
+    "type": "company"
+   },
+   {
+    "title": "Tietoevry ransomware attack causes outages for Swedish firms, cities",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/tietoevry-ransomware-attack-causes-outages-for-swedish-firms-cities/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "kalix-municipality-2021",
+  "title": "Ransomware attack on Kalix municipality",
+  "organisation": "Kalix kommun",
+  "country": "SE",
+  "countries": [
+   "SE"
+  ],
+  "sector": "government",
+  "type": "ransomware",
+  "event_date": "2021-12-16",
+  "event_end": null,
+  "discovered_date": "2021-12-16",
+  "published_date": "2021-12-16",
+  "date_note": null,
+  "summary": "Kalix municipality in northern Sweden lost nearly all of its IT systems to ransomware in the early hours of 16 December 2021. Staff went over to pen and paper while systems were rebuilt. The municipality said that paying a ransom was never an option.",
+  "consequences": [
+   "Home care and home nursing staff could not reach patient records or medication lists",
+   "Salary payments were disrupted",
+   "Finance systems, email and internet access were unavailable",
+   "About one in three PCs was too old to update and had to be replaced"
+  ],
+  "technical": "Attackers got into the municipality's systems, encrypted them and demanded payment. How they got in is not stated in the sources reviewed; outdated client computers were found during recovery.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": null,
+  "mitigations": [
+   "Replace or isolate computers that can no longer be updated",
+   "Keep printed or offline copies of critical care information",
+   "Practise running essential services without IT",
+   "Keep offline backups and a tested recovery order"
+  ],
+  "known_at": [
+   {
+    "date": "2021-12-16",
+    "text": "The municipality confirmed in the afternoon that it had been hit by ransomware.",
+    "source_url": "https://www.svt.se/nyheter/lokalt/norrbotten/it-attacken-mot-kalix-kommun-detta-har-hant"
+   },
+   {
+    "date": "2021-12-17",
+    "text": "No systems had been restarted; the most important ones were expected back the following week at the earliest.",
+    "source_url": "https://www.svt.se/nyheter/lokalt/norrbotten/it-attacken-mot-kalix-kommun-detta-har-hant"
+   }
+  ],
+  "sources": [
+   {
+    "title": "It-attacken mot Kalix kommun – detta har hänt",
+    "publisher": "SVT Nyheter Norrbotten",
+    "url": "https://www.svt.se/nyheter/lokalt/norrbotten/it-attacken-mot-kalix-kommun-detta-har-hant",
+    "type": "news"
+   },
+   {
+    "title": "När Kalix slocknade",
+    "publisher": "Tjugofyra7",
+    "url": "https://www.tjugofyra7.se/amnesomraden/cybersakerhet/2022/nar-kalix-slocknade/",
+    "type": "news"
+   },
+   {
+    "title": "IT-attacken i Kalix satte säkerheten på kartan",
+    "publisher": "Ingenjören",
+    "url": "https://ingenjoren.se/2024/02/21/it-attacken-i-kalix-satte-sakerheten-pa-kartan/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "svenska-kyrkan-2023",
+  "title": "Ransomware attack on the Church of Sweden",
+  "organisation": "Svenska kyrkan",
+  "country": "SE",
+  "countries": [
+   "SE"
+  ],
+  "sector": "multiple",
+  "type": "ransomware",
+  "event_date": "2023-11-23",
+  "event_end": null,
+  "discovered_date": "2023-11-23",
+  "published_date": null,
+  "date_note": null,
+  "summary": "The Church of Sweden discovered on 23 November 2023 that a criminal attacker had reached a number of its IT systems and work computers. The church refused to pay, and it took about three months before almost all systems were running again. Stolen files were published in May 2024.",
+  "consequences": [
+   "Many parishes had to work with pen and paper",
+   "Almost all systems were back after about three months",
+   "About 2.3 million stolen files were published on 21 May 2024, most of them from 3,100 work computers",
+   "Names, contact details, personal identity numbers and in some cases account details may have been exposed; the membership register was not accessed, according to the church"
+  ],
+  "technical": "A double-extortion ransomware attack: data was copied before systems were locked. The church has not published how the attacker first got in.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "BlackCat (ALPHV) criminal network",
+   "by": "Svenska kyrkan",
+   "confidence": "reported",
+   "source_url": "https://www.svenskakyrkan.se/cyberangrepp-mot-svenska-kyrkan-2023"
+  },
+  "mitigations": [
+   "Monitor shared IT environments continuously",
+   "Limit what is stored on individual work computers",
+   "Prepare continuity plans for paper-based work",
+   "Tell affected people early when personal data may have been taken"
+  ],
+  "known_at": [
+   {
+    "date": "2023-11-23",
+    "text": "The church discovered the attack and began protecting its systems.",
+    "source_url": "https://www.svenskakyrkan.se/press/cyberangreppet-20232024"
+   },
+   {
+    "date": "2024-01-22",
+    "text": "The church informed the public broadly about the personal data incident.",
+    "source_url": "https://www.svenskakyrkan.se/press/cyberangreppet-20232024"
+   },
+   {
+    "date": "2024-05-21",
+    "text": "The church confirmed that a large amount of stolen data had been published.",
+    "source_url": "https://via.tt.se/pressmeddelande/3393640/det-fortsatta-arbetet-efter-cyberangreppet?publisherId=1344892&lang=sv"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cyberangreppet 2023–2024",
+    "publisher": "Svenska kyrkan",
+    "url": "https://www.svenskakyrkan.se/press/cyberangreppet-20232024",
+    "type": "company"
+   },
+   {
+    "title": "Cyberangrepp mot Svenska kyrkan",
+    "publisher": "Svenska kyrkan",
+    "url": "https://www.svenskakyrkan.se/cyberangrepp-mot-svenska-kyrkan-2023",
+    "type": "company"
+   },
+   {
+    "title": "Det fortsatta arbetet efter cyberangreppet (press release)",
+    "publisher": "Svenska kyrkan via TT",
+    "url": "https://via.tt.se/pressmeddelande/3393640/det-fortsatta-arbetet-efter-cyberangreppet?publisherId=1344892&lang=sv",
+    "type": "company"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "miljodata-2025",
+  "title": "Attack and data leak at HR system supplier Miljödata",
+  "organisation": "Miljödata",
+  "country": "SE",
+  "countries": [
+   "SE"
+  ],
+  "sector": "it-services",
+  "type": "data-breach",
+  "event_date": null,
+  "event_end": null,
+  "discovered_date": "2025-08-23",
+  "published_date": null,
+  "date_note": "Authorities said the breach was discovered on Saturday 23 August 2025; the company disclosed it on 25 August. The date of the first intrusion is not public in the sources reviewed.",
+  "summary": "Miljödata, whose HR and work environment systems are used by most Swedish municipalities, was attacked in late August 2025. Attackers stole a large volume of personal data and later published it. The Swedish data protection authority IMY found the company's security insufficient and fined it SEK 1.8 million.",
+  "consequences": [
+   "Around 200 municipalities and regions were reported to be disrupted",
+   "Personal identity numbers, contact details and sensitive data on sick leave, rehabilitation and school incidents were exposed",
+   "2.2 million people were affected according to the company; prosecutors earlier said data on over 1.5 million had been published",
+   "Administrative fine of SEK 1,800,000 under GDPR Article 32(1)"
+  ],
+  "technical": "IMY found that the company did not carry out adequate checks when installing new software and had no automated real-time monitoring to detect intrusions. The exact entry route is not described in the sources reviewed.",
+  "cves": [],
+  "attack_techniques": [],
+  "attribution": {
+   "claim": "A group calling itself Datacarry published the data",
+   "by": "BleepingComputer",
+   "confidence": "reported",
+   "source_url": "https://www.bleepingcomputer.com/news/security/data-breach-at-major-swedish-software-supplier-impacts-15-million/"
+  },
+  "mitigations": [
+   "Check new software before it is installed in production",
+   "Use automated, real-time intrusion monitoring",
+   "Store less sensitive data and delete it when it is no longer needed",
+   "As a customer: review which personal data suppliers hold for you"
+  ],
+  "known_at": [
+   {
+    "date": "2025-08-25",
+    "text": "Miljödata disclosed the incident, according to BleepingComputer; the attackers demanded 1.5 bitcoin.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/data-breach-at-major-swedish-software-supplier-impacts-15-million/"
+   },
+   {
+    "date": "2025-11-03",
+    "text": "IMY opened reviews of Miljödata, two municipalities and one region.",
+    "source_url": "https://www.imy.se/nyheter/imy-inleder-granskningar-utifran-miljodata-lackan/"
+   },
+   {
+    "date": "2026-09-22",
+    "text": "It was reported that IMY had fined Miljödata SEK 1.8 million and that the company put the number of affected people at 2.2 million.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/sweden-fines-milj-data-183-000-over-breach-affecting-22-million"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Swedish DPA fines Miljödata i Karlskrona approximately EUR 160 000",
+    "publisher": "European Data Protection Board",
+    "url": "https://www.edpb.europa.eu/news/swedish-dpa-fines-miljodata-i-karlskrona-approximately-eur-160-000-for-insufficient-technical_et",
+    "type": "official"
+   },
+   {
+    "title": "IMY inleder granskningar utifrån Miljödata-läckan",
+    "publisher": "Integritetsskyddsmyndigheten (IMY)",
+    "url": "https://www.imy.se/nyheter/imy-inleder-granskningar-utifran-miljodata-lackan/",
+    "type": "official"
+   },
+   {
+    "title": "Data breach at major Swedish software supplier impacts 1.5 million",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/data-breach-at-major-swedish-software-supplier-impacts-15-million/",
+    "type": "news"
+   },
+   {
+    "title": "Ransomware attack on IT supplier disrupts hundreds of Swedish municipalities",
+    "publisher": "IT Pro",
+    "url": "https://www.itpro.com/uk/security/cyber-attacks/ransomware-attack-on-it-supplier-disrupts-hundreds-of-swedish-municipalities",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "auchan-loyalty-data-2025",
+  "title": "Auchan loyalty account data breach",
+  "organisation": "Auchan",
+  "country": "FR",
+  "countries": [
+   "FR"
+  ],
+  "sector": "retail",
+  "type": "data-breach",
+  "event_date": null,
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": "2025-08-21",
+  "date_note": "Auchan has not published an exact attack date; it said the attack was identified the weekend before 21 August 2025.",
+  "summary": "French grocery chain Auchan told customers in August 2025 that a cyberattack had given outsiders access to personal data linked to their loyalty accounts. The company said bank details, passwords and PIN codes were not affected. It was a separate event from the customer data breach Auchan disclosed in November 2024.",
+  "consequences": [
+   "Several hundred thousand customers were affected, according to the company",
+   "Names, postal and email addresses, phone numbers and loyalty card numbers were exposed",
+   "The breach was reported to the French data protection authority CNIL",
+   "Customers were warned about phishing that uses the stolen data"
+  ],
+  "technical": null,
+  "cves": [],
+  "attack_techniques": [],
+  "attribution": null,
+  "mitigations": [
+   "Warn customers quickly and say exactly which data was taken",
+   "Never ask for passwords or PIN codes by email, text or phone, and tell customers so",
+   "Monitor loyalty accounts for unusual logins and redemptions",
+   "Limit bulk access to customer registers"
+  ],
+  "known_at": [
+   {
+    "date": "2025-08-21",
+    "text": "Le Monde Informatique reported the new breach; Auchan said it had been identified the previous weekend.",
+    "source_url": "https://www.lemondeinformatique.fr/actualites/lireamp-encore-pirate-auchan-alerte-sur-une-fuite-de-donnees-clients-97652.html"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Encore piraté, Auchan alerte sur une fuite de données clients",
+    "publisher": "Le Monde Informatique",
+    "url": "https://www.lemondeinformatique.fr/actualites/lireamp-encore-pirate-auchan-alerte-sur-une-fuite-de-donnees-clients-97652.html",
+    "type": "news"
+   },
+   {
+    "title": "Hundreds of Thousands Affected by Auchan Data Breach",
+    "publisher": "SecurityWeek",
+    "url": "https://www.securityweek.com/hundreds-of-thousands-affected-by-auchan-data-breach/",
+    "type": "news"
+   },
+   {
+    "title": "Auchan retailer data breach impacts hundreds of thousands of customers",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/auchan-retailer-data-breach-impacts-hundreds-of-thousands-of-customers/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "chsf-corbeil-essonnes-2022",
+  "title": "Ransomware attack on the Corbeil-Essonnes hospital (CHSF)",
+  "organisation": "Centre Hospitalier Sud Francilien",
+  "country": "FR",
+  "countries": [
+   "FR"
+  ],
+  "sector": "healthcare",
+  "type": "ransomware",
+  "event_date": "2022-08-21",
+  "event_end": null,
+  "discovered_date": "2022-08-21",
+  "published_date": "2022-08-21",
+  "date_note": "INCYBER dates the attack to 20 August; the hospital's own statement says 1 a.m. on 21 August.",
+  "summary": "The Centre Hospitalier Sud Francilien, a hospital with about 1,000 beds south of Paris, was attacked at around 1 a.m. on 21 August 2022 and activated its emergency plan. Patients who needed the technical facilities were sent to other hospitals. The hospital did not pay, and stolen data was published on 23 September.",
+  "consequences": [
+   "The hospital's clinical software was paralysed",
+   "Patients needing technical facilities were referred or transferred to other hospitals",
+   "More than 11 GB of data was published, including social security numbers and examination reports",
+   "The hospital said the attack was confined to virtual servers and about 10% of its storage"
+  ],
+  "technical": "A double-extortion ransomware attack that hit virtual servers and part of the storage. The entry route is not given in the sources reviewed.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "LockBit 3.0 ransomware group",
+   "by": "Le Monde Informatique; claimed by the group",
+   "confidence": "reported",
+   "source_url": "https://www.lemondeinformatique.fr/actualites/lire-piratage-du-ch-sud-francilien-de-corbeil-essonnes-des-donnees-sensibles-divulguees-88114.html"
+  },
+  "mitigations": [
+   "Segment clinical systems and storage",
+   "Prepare for care with limited IT and agree on patient transfers in advance",
+   "Protect backups and virtualisation platforms separately",
+   "Tell patients and staff about phishing risks after a leak"
+  ],
+  "known_at": [
+   {
+    "date": "2022-08-21",
+    "text": "The hospital announced that it had activated its emergency plan because of a computer attack.",
+    "source_url": "https://ewatchers.org/info/2022-08-21-centre-hospitalier-sud-francilien-tous-les-logiciels-metiers-paralyses-11"
+   },
+   {
+    "date": "2022-09-23",
+    "text": "After the hospital refused to pay, the attackers published stolen data.",
+    "source_url": "https://www.lemondeinformatique.fr/actualites/lire-piratage-du-ch-sud-francilien-de-corbeil-essonnes-des-donnees-sensibles-divulguees-88114.html"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Piratage du CH Sud Francilien de Corbeil-Essonnes : des données sensibles divulguées",
+    "publisher": "Le Monde Informatique",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-piratage-du-ch-sud-francilien-de-corbeil-essonnes-des-donnees-sensibles-divulguees-88114.html",
+    "type": "news"
+   },
+   {
+    "title": "Centre Hospitalier Sud Francilien – Tous les logiciels métiers paralysés (reproduces hospital statements)",
+    "publisher": "eWatchers.org",
+    "url": "https://ewatchers.org/info/2022-08-21-centre-hospitalier-sud-francilien-tous-les-logiciels-metiers-paralyses-11",
+    "type": "report"
+   },
+   {
+    "title": "Piratage du CHSF : 11,7 Go de données publiées",
+    "publisher": "INCYBER News",
+    "url": "https://incyber.org/article/piratage-du-chsf-117-go-de-donnees-publiees/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "wannacry-nhs-2017",
+  "title": "WannaCry ransomware and the NHS in England",
+  "organisation": "NHS England",
+  "country": "GB",
+  "countries": [
+   "GB"
+  ],
+  "sector": "healthcare",
+  "type": "ransomware",
+  "event_date": "2017-05-12",
+  "event_end": null,
+  "discovered_date": "2017-05-12",
+  "published_date": "2017-05-12",
+  "date_note": "This entry covers the effect on the NHS in England; WannaCry itself affected some 150 countries.",
+  "summary": "WannaCry, a self-spreading ransomware worm, was released worldwide on 12 May 2017 and became the largest cyber attack to affect the NHS in England. It exploited a Windows weakness for which Microsoft had already released an update in March. A researcher's activation of a \"kill switch\" stopped it from spreading further.",
+  "consequences": [
+   "At least 81 of 236 NHS trusts in England were affected",
+   "A further 603 primary care and other NHS organisations were infected, including 595 GP practices",
+   "6,912 cancelled appointments were identified; NHS England estimated over 19,000 in total",
+   "Patients in five areas had to travel further to accident and emergency departments"
+  ],
+  "technical": "The worm spread by itself between Windows computers through a flaw in the SMBv1 file-sharing service, fixed in Microsoft bulletin MS17-010 on 14 March 2017. Unpatched or unsupported systems were exposed.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1210",
+    "name": "Exploitation of Remote Services"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "North Korean actors known as the Lazarus Group (assessed as highly likely)",
+   "by": "UK government / NCSC",
+   "confidence": "official",
+   "source_url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
+  },
+  "mitigations": [
+   "Install critical security updates promptly and check that it has been done",
+   "Disable SMBv1 and block SMB at the network boundary",
+   "Replace unsupported operating systems",
+   "Test backups and incident plans, including communication without email"
+  ],
+  "known_at": [
+   {
+    "date": "2017-05-12",
+    "text": "WannaCry spread worldwide; NHS England initially identified 45 affected NHS organisations.",
+    "source_url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+   },
+   {
+    "date": "2017-10-27",
+    "text": "The National Audit Office published its investigation of the impact on the NHS.",
+    "source_url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+   },
+   {
+    "date": "2017-12-19",
+    "text": "The UK government publicly attributed the incident to the Lazarus Group.",
+    "source_url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Investigation: WannaCry cyber attack and the NHS",
+    "publisher": "National Audit Office",
+    "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/",
+    "type": "official"
+   },
+   {
+    "title": "Indicators Associated With WannaCry Ransomware",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+    "type": "official"
+   },
+   {
+    "title": "Foreign Office Minister condemns North Korean actor for WannaCry attacks",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "notpetya-2017",
+  "title": "NotPetya destructive malware",
+  "organisation": null,
+  "country": "UA",
+  "countries": [
+   "UA",
+   "DK",
+   "US"
+  ],
+  "sector": "multiple",
+  "type": "wiper",
+  "event_date": "2017-06-27",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": "2017-06-27",
+  "date_note": null,
+  "summary": "NotPetya spread on 27 June 2017 through M.E.Doc, a Ukrainian tax accounting program. It looked like ransomware but behaved like destructive malware, since victims could probably not recover their files even if they paid. It reached far beyond Ukraine and hit international companies.",
+  "consequences": [
+   "Primary targets were Ukraine's financial, energy and government sectors, according to the UK government",
+   "The UK government put the cost to organisations across Europe at hundreds of millions of pounds",
+   "Maersk reinstalled 4,000 servers, 45,000 PCs and 2,500 applications in ten days",
+   "Merck reported costs of about USD 310 million"
+  ],
+  "technical": "Attackers had placed a backdoor in M.E.Doc's development environment as early as 14 April 2017. Inside networks the malware spread with stolen Windows credentials and the SMB weaknesses fixed in MS17-010, then encrypted files and the master boot record.",
+  "cves": [
+   "CVE-2017-0144",
+   "CVE-2017-0145"
+  ],
+  "attack_techniques": [
+   {
+    "id": "T1195.002",
+    "name": "Supply Chain Compromise: Compromise Software Supply Chain"
+   },
+   {
+    "id": "T1003",
+    "name": "OS Credential Dumping"
+   },
+   {
+    "id": "T1210",
+    "name": "Exploitation of Remote Services"
+   },
+   {
+    "id": "T1561.002",
+    "name": "Disk Wipe: Disk Structure Wipe"
+   }
+  ],
+  "attribution": {
+   "claim": "Russian government, specifically the Russian military",
+   "by": "UK government",
+   "confidence": "official",
+   "source_url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks"
+  },
+  "mitigations": [
+   "Apply MS17-010 and other critical updates everywhere",
+   "Limit local administrator rights and the reuse of administrator accounts",
+   "Segment networks, especially between countries and business units",
+   "Keep offline copies of backups and of directory services"
+  ],
+  "known_at": [
+   {
+    "date": "2017-06-27",
+    "text": "US authorities were notified of Petya-like malware in several countries and sectors.",
+    "source_url": "https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware"
+   },
+   {
+    "date": "2018-01-25",
+    "text": "It was reported that Maersk had rebuilt its whole infrastructure in ten days.",
+    "source_url": "https://www.theregister.com/2018/01/25/after_notpetya_maersk_replaced_everything/"
+   },
+   {
+    "date": "2018-02-15",
+    "text": "The UK government attributed the attack to the Russian military.",
+    "source_url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Petya Ransomware",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware",
+    "type": "official"
+   },
+   {
+    "title": "Foreign Office Minister condemns Russia for NotPetya attacks",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks",
+    "type": "official"
+   },
+   {
+    "title": "IT 'heroes' saved Maersk from NotPetya with ten-day reinstallation blitz",
+    "publisher": "The Register",
+    "url": "https://www.theregister.com/2018/01/25/after_notpetya_maersk_replaced_everything/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "colonial-pipeline-2021",
+  "title": "Colonial Pipeline ransomware attack",
+  "organisation": "Colonial Pipeline Company",
+  "country": "US",
+  "countries": [
+   "US"
+  ],
+  "sector": "energy",
+  "type": "ransomware",
+  "event_date": "2021-05-07",
+  "event_end": "2021-05-13",
+  "discovered_date": "2021-05-07",
+  "published_date": null,
+  "date_note": "End date is when Colonial announced the full restart.",
+  "summary": "Colonial Pipeline found a ransom note on its IT network early on 7 May 2021 and shut down its 5,500-mile fuel pipeline as a precaution. The pipeline supplies nearly half of the fuel used on the US East Coast. There was no sign that the control systems themselves had been hit by the ransomware.",
+  "consequences": [
+   "All 5,500 miles of pipeline were shut down",
+   "Restart began on the evening of 12 May; deliveries to all markets had resumed on 13 May",
+   "A ransom of about USD 4.4 million was paid, according to the congressional hearing"
+  ],
+  "technical": "The earliest known access was on 29 April 2021, through an old VPN profile that was no longer meant to be in use. It was protected only by a username and password, without a one-time code.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1133",
+    "name": "External Remote Services"
+   },
+   {
+    "id": "T1078",
+    "name": "Valid Accounts"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "DarkSide ransomware",
+   "by": "FBI",
+   "confidence": "official",
+   "source_url": "https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks"
+  },
+  "mitigations": [
+   "Require multi-factor authentication for all remote access",
+   "Remove unused accounts and VPN profiles",
+   "Separate IT networks from operational technology",
+   "Practise manual operation and controlled restart"
+  ],
+  "known_at": [
+   {
+    "date": "2021-05-10",
+    "text": "The FBI confirmed that DarkSide ransomware was responsible.",
+    "source_url": "https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks"
+   },
+   {
+    "date": "2021-05-13",
+    "text": "Colonial announced that the whole pipeline system had been restarted.",
+    "source_url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident"
+   },
+   {
+    "date": "2021-06-09",
+    "text": "At a House hearing, Mandiant described entry through an old VPN profile on 29 April.",
+    "source_url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Colonial Pipeline Cyber Incident",
+    "publisher": "US Department of Energy",
+    "url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident",
+    "type": "official"
+   },
+   {
+    "title": "Cyber Threats in the Pipeline: hearing transcript",
+    "publisher": "US House Committee on Homeland Security (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg45085/html/CHRG-117hhrg45085.htm",
+    "type": "official"
+   },
+   {
+    "title": "DarkSide Ransomware: Best Practices for Preventing Business Disruption",
+    "publisher": "CISA and FBI",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-131a",
+    "type": "official"
+   },
+   {
+    "title": "FBI Statement on Compromise of Colonial Pipeline Networks",
+    "publisher": "FBI",
+    "url": "https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "solarwinds-orion-2020",
+  "title": "SolarWinds Orion supply chain compromise",
+  "organisation": "SolarWinds",
+  "country": "US",
+  "countries": [
+   "US"
+  ],
+  "sector": "multiple",
+  "type": "espionage",
+  "event_date": null,
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": "CISA dates the activity to at least March 2020; it became publicly known in December 2020.",
+  "summary": "Attackers inserted malicious code into updates of SolarWinds Orion, a widely used network management product, and used it to get into US government agencies and companies. CISA ordered federal agencies to disconnect the product on 13 December 2020. The US government later attributed the operation to Russia's foreign intelligence service.",
+  "consequences": [
+   "US government agencies, critical infrastructure and private organisations were compromised",
+   "Federal civilian agencies were ordered to disconnect or power down affected Orion versions",
+   "CISA judged the threat to be a grave risk and expected removal to be highly complex"
+  ],
+  "technical": "A tampered program library was added to the vendor's software process and signed with its legitimate certificate, so the update looked genuine. CISA also found other entry routes, including abuse of legitimate accounts, and in some networks the attackers obtained the keys used to sign single sign-on tokens.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1195.002",
+    "name": "Supply Chain Compromise: Compromise Software Supply Chain"
+   },
+   {
+    "id": "T1078",
+    "name": "Valid Accounts"
+   }
+  ],
+  "attribution": {
+   "claim": "Russian Foreign Intelligence Service (SVR)",
+   "by": "US government",
+   "confidence": "official",
+   "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a"
+  },
+  "mitigations": [
+   "Restrict outbound internet access from management servers",
+   "Monitor sign-ins and token use for anomalies",
+   "Protect build and signing environments at software suppliers",
+   "Keep an inventory so that affected products can be found and isolated quickly"
+  ],
+  "known_at": [
+   {
+    "date": "2020-12-13",
+    "text": "CISA issued Emergency Directive 21-01 on the SolarWinds Orion compromise.",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a"
+   },
+   {
+    "date": "2021-01-06",
+    "text": "CISA said it had evidence of entry routes other than the SolarWinds product.",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a"
+   },
+   {
+    "date": "2021-04-15",
+    "text": "The US government attributed the activity to the Russian Foreign Intelligence Service (SVR).",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a",
+    "type": "official"
+   },
+   {
+    "title": "ED 21-01: Mitigate SolarWinds Orion Code Compromise",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise-closed",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "ukraine-power-grid-2015",
+  "title": "Power outages in Ukraine after cyber attacks on three grid companies",
+  "organisation": "Three regional electricity distributors (oblenergos)",
+  "country": "UA",
+  "countries": [
+   "UA"
+  ],
+  "sector": "energy",
+  "type": "sabotage",
+  "event_date": "2015-12-23",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": null,
+  "summary": "Intruders remotely operated circuit breakers at three regional electricity distribution companies in Ukraine on 23 December 2015. The attacks came within 30 minutes of each other. US investigators who interviewed the companies concluded that external attackers had caused the outages.",
+  "consequences": [
+   "About 225,000 customers lost power",
+   "Some computer systems were wiped at all three companies",
+   "The companies were still running under constrained operations after power was restored",
+   "Three other organisations were intruded upon but had no operational impact"
+  ],
+  "technical": "The companies believe the attackers had obtained legitimate credentials and used existing remote administration tools or control system client software over VPN connections. Systems were then wiped with KillDisk. BlackEnergy malware was present, but its role was not established.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1133",
+    "name": "External Remote Services"
+   },
+   {
+    "id": "T1078",
+    "name": "Valid Accounts"
+   },
+   {
+    "id": "T1485",
+    "name": "Data Destruction"
+   },
+   {
+    "id": "T1561.002",
+    "name": "Disk Wipe: Disk Structure Wipe"
+   }
+  ],
+  "attribution": {
+   "claim": "Russian nation-state cyber actors",
+   "by": "US government",
+   "confidence": "official",
+   "source_url": "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01"
+  },
+  "mitigations": [
+   "Isolate control system networks from untrusted networks",
+   "Limit remote access and require strong authentication",
+   "Use application allow-listing on control system computers",
+   "Keep the ability to operate manually"
+  ],
+  "known_at": [
+   {
+    "date": "2015-12-23",
+    "text": "Ukrainian power companies had unscheduled outages affecting a large number of customers.",
+    "source_url": "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01"
+   },
+   {
+    "date": "2021-07-20",
+    "text": "CISA updated its alert: the US government attributes the activity to Russian nation-state actors.",
+    "source_url": "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cyber-Attack Against Ukrainian Critical Infrastructure (IR-ALERT-H-16-056-01)",
+    "publisher": "CISA / ICS-CERT",
+    "url": "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "norsk-hydro-2019",
+  "title": "Ransomware attack on Norsk Hydro",
+  "organisation": "Norsk Hydro",
+  "country": "NO",
+  "countries": [
+   "NO"
+  ],
+  "sector": "manufacturing",
+  "type": "ransomware",
+  "event_date": "2019-03-19",
+  "event_end": null,
+  "discovered_date": "2019-03-19",
+  "published_date": "2019-03-19",
+  "date_note": null,
+  "summary": "The Norwegian aluminium producer Hydro was hit by the LockerGoga ransomware in the early hours of 19 March 2019, and its entire global organisation was affected. The company refused to pay, switched to manual operation and rebuilt its systems from backup. It was praised for communicating openly throughout.",
+  "consequences": [
+   "Production stopped at some plants while others switched to manual operation",
+   "The Extruded Solutions business had the largest operational and financial losses",
+   "Files on thousands of servers and PCs were locked",
+   "Hydro estimated the total cost at around NOK 800 million"
+  ],
+  "technical": "Entry came about three months earlier, when an employee opened an infected email that appeared to come from a trusted customer. The attackers then moved through the network unnoticed before they started the encryption.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1566.001",
+    "name": "Phishing: Spearphishing Attachment"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": null,
+  "mitigations": [
+   "Monitor for intruders between first access and encryption",
+   "Keep backups that can restore whole servers and PCs",
+   "Practise manual production",
+   "Plan for open communication, including a fallback website"
+  ],
+  "known_at": [
+   {
+    "date": "2019-03-19",
+    "text": "Hydro announced that most business areas were affected and that it was switching to manual operation.",
+    "source_url": "https://www.hydro.com/en/global/media/news/2019/hydro-subject-to-cyber-attack/"
+   },
+   {
+    "date": "2019-12-16",
+    "text": "Hydro and Microsoft described how the attack began with an infected email three months earlier.",
+    "source_url": "https://news.microsoft.com/source/features/digital-transformation/hackers-hit-norsk-hydro-ransomware-company-responded-transparency/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cyber-attack on Hydro",
+    "publisher": "Hydro",
+    "url": "https://www.hydro.com/en/global/media/on-the-agenda/cyber-attack/",
+    "type": "company"
+   },
+   {
+    "title": "Hydro subject to cyber attack",
+    "publisher": "Hydro",
+    "url": "https://www.hydro.com/en/global/media/news/2019/hydro-subject-to-cyber-attack/",
+    "type": "company"
+   },
+   {
+    "title": "Hackers hit Norsk Hydro with ransomware. The company responded with transparency",
+    "publisher": "Microsoft",
+    "url": "https://news.microsoft.com/source/features/digital-transformation/hackers-hit-norsk-hydro-ransomware-company-responded-transparency/",
+    "type": "report"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "viasat-ka-sat-2022",
+  "title": "Attack on the Viasat KA-SAT satellite broadband network",
+  "organisation": "Viasat",
+  "country": "UA",
+  "countries": [
+   "UA"
+  ],
+  "sector": "telecom",
+  "type": "sabotage",
+  "event_date": "2022-02-24",
+  "event_end": null,
+  "discovered_date": "2022-02-24",
+  "published_date": null,
+  "date_note": "The country is set to Ukraine, the main affected area; customers in several other European countries were also hit.",
+  "summary": "Satellite broadband in Ukraine and other parts of Europe was cut on 24 February 2022, about an hour before Russia's full-scale invasion. Attackers got into the management part of the KA-SAT network and sent commands that made tens of thousands of modems unusable. Viasat said that neither the satellite nor user data was affected.",
+  "consequences": [
+   "Several thousand customers in Ukraine lost their connection",
+   "Tens of thousands of fixed broadband customers elsewhere in Europe were affected",
+   "Wind farms and internet users in central Europe were disrupted",
+   "Nearly 30,000 replacement modems had been shipped by the end of March 2022"
+  ],
+  "technical": "The attackers used a misconfigured VPN appliance to reach the trusted management network, moved on to the segment that operates the network and sent legitimate management commands that overwrote key data in the modems' memory. A denial-of-service attack from modems in Ukraine took place at the same time.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1133",
+    "name": "External Remote Services"
+   },
+   {
+    "id": "T1498",
+    "name": "Network Denial of Service"
+   },
+   {
+    "id": "T1485",
+    "name": "Data Destruction"
+   }
+  ],
+  "attribution": {
+   "claim": "Russia (assessed as almost certain by the UK NCSC)",
+   "by": "UK government with the EU, the US and allies",
+   "confidence": "official",
+   "source_url": "https://www.gov.uk/government/news/russia-behind-cyber-attack-with-europe-wide-impact-an-hour-before-ukraine-invasion"
+  },
+  "mitigations": [
+   "Check the configuration of VPN appliances and require strong authentication",
+   "Isolate management networks and limit who can send mass commands",
+   "Require approval for commands that affect many devices",
+   "Have a backup connection for critical operations"
+  ],
+  "known_at": [
+   {
+    "date": "2022-03-30",
+    "text": "Viasat published its overview of the attack, including the misconfigured VPN appliance.",
+    "source_url": "https://www.viasat.com/perspectives/corporate/2022/ka-sat-network-cyber-attack-overview/"
+   },
+   {
+    "date": "2022-05-10",
+    "text": "The UK, the EU, the US and allies declared Russia responsible.",
+    "source_url": "https://www.gov.uk/government/news/russia-behind-cyber-attack-with-europe-wide-impact-an-hour-before-ukraine-invasion"
+   }
+  ],
+  "sources": [
+   {
+    "title": "KA-SAT Network cyber attack overview",
+    "publisher": "Viasat",
+    "url": "https://www.viasat.com/perspectives/corporate/2022/ka-sat-network-cyber-attack-overview/",
+    "type": "company"
+   },
+   {
+    "title": "Russia behind cyber-attack with Europe-wide impact an hour before Ukraine invasion",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/russia-behind-cyber-attack-with-europe-wide-impact-an-hour-before-ukraine-invasion",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "hse-ireland-2021",
+  "title": "Conti ransomware attack on the Irish health service",
+  "organisation": "Health Service Executive (HSE)",
+  "country": "IE",
+  "countries": [
+   "IE"
+  ],
+  "sector": "healthcare",
+  "type": "ransomware",
+  "event_date": "2021-05-14",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": "First infection was on 18 March 2021; encryption started on 14 May 2021.",
+  "summary": "Conti ransomware was launched inside Ireland's national health service on 14 May 2021, and the HSE shut down its whole network to contain it. The attackers had been inside since 18 March, and several warning signs were missed. No ransom was paid, although the attackers later posted a decryption tool.",
+  "consequences": [
+   "All HSE systems were taken offline, whether encrypted or not",
+   "Some non-emergency procedures were postponed",
+   "99% of applications were restored by 21 September 2021, 130 days after the encryption",
+   "The HSE spent EUR 51 million in 2021 as a result (EUR 37 million revenue and EUR 14 million capital)"
+  ],
+  "technical": "The first infection came when a user opened a malicious Excel file attached to an email. The attackers stayed inside for eight weeks and spread to servers and hospitals during the final week. An independent review found weak security, no senior person responsible for cybersecurity and detections that were not followed up.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1566.001",
+    "name": "Phishing: Spearphishing Attachment"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "Conti ransomware (criminal, human-operated)",
+   "by": "National Cyber Security Centre, Ireland",
+   "confidence": "official",
+   "source_url": "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf"
+  },
+  "mitigations": [
+   "Investigate antivirus and monitoring alerts, and assign someone to do it",
+   "Appoint a senior person responsible for cybersecurity",
+   "Segment national networks so a shutdown can be limited",
+   "Keep offline backups and practise recovering at scale"
+  ],
+  "known_at": [
+   {
+    "date": "2021-05-14",
+    "text": "The Irish NCSC was told in the morning of a Conti attack; the HSE shut down all its IT systems.",
+    "source_url": "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf"
+   },
+   {
+    "date": "2021-05-21",
+    "text": "A decryption tool was received; it had to be verified and rebuilt before use.",
+    "source_url": "https://www.audit.gov.ie/en/find-report/publications/2022/12-financial-impact-of-cyber-security-attack.pdf"
+   },
+   {
+    "date": "2021-12-10",
+    "text": "Findings of the independent PwC review were reported: entry on 18 March and missed warnings.",
+    "source_url": "https://www.infosecurity-magazine.com/news/hse-missed-cyberattacks-warning/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Financial impact of cyber security attack (chapter 12)",
+    "publisher": "Comptroller and Auditor General, Ireland",
+    "url": "https://www.audit.gov.ie/en/find-report/publications/2022/12-financial-impact-of-cyber-security-attack.pdf",
+    "type": "official"
+   },
+   {
+    "title": "Ransomware Attack on Health Sector – update",
+    "publisher": "National Cyber Security Centre, Ireland",
+    "url": "https://www.ncsc.gov.ie/pdfs/HSE_Conti_140521_UPDATE.pdf",
+    "type": "official"
+   },
+   {
+    "title": "Cyber-attack and HSE response",
+    "publisher": "HSE",
+    "url": "https://www2.hse.ie/services/cyber-attack/what-happened/",
+    "type": "official"
+   },
+   {
+    "title": "HSE Missed Cyber-Attack's Warning Signs",
+    "publisher": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/hse-missed-cyberattacks-warning/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "change-healthcare-2024",
+  "title": "Ransomware attack on Change Healthcare",
+  "organisation": "Change Healthcare (UnitedHealth Group)",
+  "country": "US",
+  "countries": [
+   "US"
+  ],
+  "sector": "healthcare",
+  "type": "ransomware",
+  "event_date": "2024-02-21",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": "2024-02-21",
+  "date_note": null,
+  "summary": "Change Healthcare, which processes medical claims for a large share of Americans, was hit by ransomware on 21 February 2024 and disconnected its network. Payments and claims were disrupted across US health care for months. The parent company paid a ransom but could not guarantee that the stolen data would stay private.",
+  "consequences": [
+   "About 190 million people were affected, according to the company in January 2025",
+   "In a survey of nearly 1,000 hospitals, 74% reported a direct impact on patient care and 94% a financial impact",
+   "A ransom of USD 22 million in bitcoin was paid",
+   "Unpaid claims built up and caused cash-flow problems for providers"
+  ],
+  "technical": "The attackers logged in with stolen credentials to a Citrix remote access portal that did not have multi-factor authentication. They moved through the network, copied data and started the ransomware nine days later.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1078",
+    "name": "Valid Accounts"
+   },
+   {
+    "id": "T1133",
+    "name": "External Remote Services"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "ALPHV/BlackCat ransomware group",
+   "by": "SecurityWeek",
+   "confidence": "reported",
+   "source_url": "https://www.securityweek.com/change-healthcare-ransomware-attack-impacts-100-million-people/"
+  },
+  "mitigations": [
+   "Require multi-factor authentication on every remote access portal",
+   "Check newly acquired companies for old and unprotected systems",
+   "Avoid depending on a single payment or claims supplier",
+   "Detect large outbound data transfers"
+  ],
+  "known_at": [
+   {
+    "date": "2024-04-30",
+    "text": "Written testimony by the CEO revealed that the portal had no multi-factor authentication.",
+    "source_url": "https://techcrunch.com/2024/04/30/uhg-change-healthcare-ransomware-compromised-credentials-mfa/"
+   },
+   {
+    "date": "2025-01-24",
+    "text": "UnitedHealth confirmed that about 190 million people were affected.",
+    "source_url": "https://techcrunch.com/2025/01/24/unitedhealth-confirms-190-million-americans-affected-by-change-healthcare-data-breach/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "What We Learned: Change Healthcare Cyber Attack",
+    "publisher": "US House Energy and Commerce Committee",
+    "url": "https://energycommerce.house.gov/posts/what-we-learned-change-healthcare-cyber-attack",
+    "type": "official"
+   },
+   {
+    "title": "Change Healthcare hackers broke in using stolen credentials — and no MFA, says UHG CEO",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2024/04/30/uhg-change-healthcare-ransomware-compromised-credentials-mfa/",
+    "type": "news"
+   },
+   {
+    "title": "UnitedHealth confirms 190 million Americans affected by Change Healthcare data breach",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/01/24/unitedhealth-confirms-190-million-americans-affected-by-change-healthcare-data-breach/",
+    "type": "news"
+   },
+   {
+    "title": "Change Healthcare Cyberattack Underscores Urgent Need to Strengthen Cyber Preparedness",
+    "publisher": "American Hospital Association",
+    "url": "https://www.aha.org/change-healthcare-cyberattack-underscores-urgent-need-strengthen-cyber-preparedness-individual-health-care-organizations-and",
+    "type": "report"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "moveit-transfer-2023",
+  "title": "Mass data theft through MOVEit Transfer",
+  "organisation": "Progress Software (MOVEit customers)",
+  "country": null,
+  "countries": [
+   "US",
+   "DE",
+   "CA",
+   "GB"
+  ],
+  "sector": "multiple",
+  "type": "data-breach",
+  "event_date": "2023-05-27",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": "Date is when exploitation is reported to have begun.",
+  "summary": "The Cl0p extortion group used a previously unknown flaw in the file transfer product MOVEit Transfer to steal data from organisations around the world, starting on 27 May 2023. Many victims were hit indirectly because a supplier used the product. The group relied on data theft and extortion rather than encryption.",
+  "consequences": [
+   "More than 1,000 victim organisations and over 60 million people were known by 25 August 2023, according to Emsisoft",
+   "The BBC, British Airways, Boots and Aer Lingus were among those affected",
+   "Staff at some organisations were warned that national insurance numbers and bank details may have been taken"
+  ],
+  "technical": "An SQL injection flaw in the internet-facing web application (CVE-2023-34362) let attackers install a web shell and copy data from the underlying database.",
+  "cves": [
+   "CVE-2023-34362"
+  ],
+  "attack_techniques": [
+   {
+    "id": "T1190",
+    "name": "Exploit Public-Facing Application"
+   },
+   {
+    "id": "T1505.003",
+    "name": "Server Software Component: Web Shell"
+   }
+  ],
+  "attribution": {
+   "claim": "Cl0p ransomware gang, also known as TA505",
+   "by": "FBI and CISA",
+   "confidence": "official",
+   "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+  },
+  "mitigations": [
+   "Patch internet-facing file transfer systems immediately",
+   "Delete transferred files when they are no longer needed",
+   "Limit which addresses can reach such systems and monitor for new files on the server",
+   "Map which suppliers handle your data and with which tools"
+  ],
+  "known_at": [
+   {
+    "date": "2023-06-02",
+    "text": "CISA added the flaw to its catalogue of known exploited vulnerabilities.",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+   },
+   {
+    "date": "2023-06-05",
+    "text": "The BBC, British Airways, Boots and Aer Lingus were reported to be affected.",
+    "source_url": "https://www.bbc.com/news/technology-65814104"
+   },
+   {
+    "date": "2023-06-07",
+    "text": "The FBI and CISA published a joint advisory on Cl0p and MOVEit.",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+   },
+   {
+    "date": "2023-08-25",
+    "text": "The number of known victim organisations passed 1,000.",
+    "source_url": "https://techcrunch.com/2023/08/25/moveit-mass-hack-by-the-numbers/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability",
+    "publisher": "CISA and FBI",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+    "type": "official"
+   },
+   {
+    "title": "MOVEit vulnerability and data extortion incident",
+    "publisher": "NCSC (UK)",
+    "url": "https://www.ncsc.gov.uk/information/moveit-vulnerability",
+    "type": "official"
+   },
+   {
+    "title": "MOVEit hack: BBC, BA and Boots among cyber attack victims",
+    "publisher": "BBC News",
+    "url": "https://www.bbc.com/news/technology-65814104",
+    "type": "news"
+   },
+   {
+    "title": "MOVEit, the biggest hack of the year, by the numbers",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2023/08/25/moveit-mass-hack-by-the-numbers/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "log4shell-2021",
+  "title": "Log4Shell vulnerability in Apache Log4j",
+  "organisation": null,
+  "country": null,
+  "countries": [],
+  "sector": "multiple",
+  "type": "vulnerability",
+  "event_date": null,
+  "event_end": null,
+  "discovered_date": "2021-11-24",
+  "published_date": "2021-12-10",
+  "date_note": "A vulnerability rather than a single attack. It was reported privately to Apache on 24 November 2021 and disclosed in December.",
+  "summary": "A critical flaw in Log4j, a logging component built into thousands of Java applications, became public in December 2021 before most users could update. It was easy to exploit and attacks began at once. The US Cyber Safety Review Board calls it an endemic vulnerability that will remain in systems for years.",
+  "consequences": [
+   "Severity score of 10.0, the highest possible",
+   "Active exploitation was reported around the time of disclosure",
+   "CISA issued an emergency directive to US federal civilian agencies"
+  ],
+  "technical": "Log4j could be made to fetch and run code from an outside server when it logged specially crafted text (CVE-2021-44228). The first fix was incomplete in certain configurations, which led to a further update (CVE-2021-45046).",
+  "cves": [
+   "CVE-2021-44228",
+   "CVE-2021-45046"
+  ],
+  "attack_techniques": [
+   {
+    "id": "T1190",
+    "name": "Exploit Public-Facing Application"
+   }
+  ],
+  "attribution": null,
+  "mitigations": [
+   "Upgrade Log4j and products that contain it",
+   "Keep an inventory of software components",
+   "Limit outbound connections from servers",
+   "Search for signs of compromise, not just missing updates"
+  ],
+  "known_at": [
+   {
+    "date": "2021-12-10",
+    "text": "Apache released version 2.15.0, the CVE number became public and CISA issued a statement.",
+    "source_url": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+   },
+   {
+    "date": "2021-12-23",
+    "text": "Cybersecurity agencies in five countries had published joint mitigation guidance.",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a"
+   },
+   {
+    "date": "2022-07-11",
+    "text": "The Cyber Safety Review Board report called Log4j an endemic vulnerability.",
+    "source_url": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Review of the December 2021 Log4j Event",
+    "publisher": "Cyber Safety Review Board",
+    "url": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf",
+    "type": "official"
+   },
+   {
+    "title": "Mitigating Log4Shell and Other Log4j-Related Vulnerabilities",
+    "publisher": "CISA and partners",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a",
+    "type": "official"
+   },
+   {
+    "title": "Apache Logging Services security page",
+    "publisher": "Apache Software Foundation",
+    "url": "https://logging.apache.org/security.html",
+    "type": "company"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "crowdstrike-outage-2024",
+  "title": "Global Windows outage after a faulty CrowdStrike update",
+  "organisation": "CrowdStrike",
+  "country": null,
+  "countries": [],
+  "sector": "multiple",
+  "type": "outage",
+  "event_date": "2024-07-19",
+  "event_end": null,
+  "discovered_date": "2024-07-19",
+  "published_date": "2024-07-19",
+  "date_note": "NOT an attack. Microsoft's blog dates the release to 18 July, which matches US local time.",
+  "summary": "This was an outage, not an attack. A defective content update for CrowdStrike's Falcon security software crashed Windows computers around the world on 19 July 2024. The update was withdrawn after 78 minutes, but computers that had already crashed had to be repaired.",
+  "consequences": [
+   "About 8.5 million Windows devices were affected, according to Microsoft (less than 1% of all Windows machines)",
+   "Microsoft described broad economic and societal effects because many critical services use the product",
+   "Mac and Linux computers were not affected",
+   "Criminals used the outage for phishing and fake CrowdStrike domains"
+  ],
+  "technical": "A bug in CrowdStrike's own content checking let a faulty file through. When the software read it, Windows crashed. No intruder was involved. CrowdStrike has since said it will release such updates in stages.",
+  "cves": [],
+  "attack_techniques": [],
+  "attribution": null,
+  "mitigations": [
+   "Roll out updates in stages, including content updates for security tools",
+   "Keep recovery keys and instructions available offline",
+   "Practise repairing many computers at once",
+   "Get repair instructions only from the supplier's official channels"
+  ],
+  "known_at": [
+   {
+    "date": "2024-07-19",
+    "text": "The update was released at 04:09 UTC and withdrawn at 05:27 UTC.",
+    "source_url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/"
+   },
+   {
+    "date": "2024-07-20",
+    "text": "Microsoft estimated that 8.5 million Windows devices were affected.",
+    "source_url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Falcon Content Update Preliminary Post Incident Report",
+    "publisher": "CrowdStrike",
+    "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/",
+    "type": "company"
+   },
+   {
+    "title": "Helping our customers through the CrowdStrike outage",
+    "publisher": "Microsoft",
+    "url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+    "type": "company"
+   },
+   {
+    "title": "Widespread IT Outage Due to CrowdStrike Update",
+    "publisher": "CISA",
+    "url": "https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update",
+    "type": "official"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "costa-rica-conti-2022",
+  "title": "Conti ransomware attack on the government of Costa Rica",
+  "organisation": "Ministerio de Hacienda",
+  "country": "CR",
+  "countries": [
+   "CR"
+  ],
+  "sector": "government",
+  "type": "ransomware",
+  "event_date": "2022-04-18",
+  "event_end": null,
+  "discovered_date": "2022-04-12",
+  "published_date": null,
+  "date_note": "Unusual activity was noticed on 12-13 April; the ransomware was confirmed and services shut down on 18 April. The 31 May attack on the social security fund, claimed by the Hive group, is a separate event.",
+  "summary": "Conti ransomware hit Costa Rica's Ministry of Finance in April 2022 and stopped its digital tax and customs services. More public bodies were attacked in the following days. The government refused to pay, and the new president declared a national emergency on 8 May.",
+  "consequences": [
+   "Digital tax and customs services were taken offline; the platforms began to return on 13 June",
+   "A ransom of USD 10 million was demanded and not paid",
+   "A national emergency was declared for the public sector",
+   "Most of a 672 GB data dump was published by the attackers"
+  ],
+  "technical": "Unusual server activity was noticed on 12-13 April, during the Easter holiday. By 18 April the malware had spread to 10 servers and 154 computers. The ministry depended on 59 systems that were 19 years old on average.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "Conti ransomware group",
+   "by": "US Department of State",
+   "confidence": "official",
+   "source_url": "https://2021-2025.state.gov/reward-offers-for-information-to-bring-conti-ransomware-variant-co-conspirators-to-justice/"
+  },
+  "mitigations": [
+   "Follow up unusual server activity at once, also during holidays",
+   "Replace or isolate outdated systems",
+   "Require multi-factor authentication",
+   "Prepare manual procedures for tax and customs"
+  ],
+  "known_at": [
+   {
+    "date": "2022-05-06",
+    "text": "The US State Department offered rewards for information on Conti leaders and cited the attack on Costa Rica.",
+    "source_url": "https://2021-2025.state.gov/reward-offers-for-information-to-bring-conti-ransomware-variant-co-conspirators-to-justice/"
+   },
+   {
+    "date": "2022-05-08",
+    "text": "President Chaves signed a decree declaring a national emergency.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/costa-rica-declares-national-emergency-after-conti-ransomware-attacks/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Reward Offers for Information to Bring Conti Ransomware Variant Co-Conspirators to Justice",
+    "publisher": "US Department of State",
+    "url": "https://2021-2025.state.gov/reward-offers-for-information-to-bring-conti-ransomware-variant-co-conspirators-to-justice/",
+    "type": "official"
+   },
+   {
+    "title": "Un año del hackeo a Hacienda: crónica del ataque que sometió a Costa Rica",
+    "publisher": "El Financiero (Costa Rica)",
+    "url": "https://www.elfinancierocr.com/tecnologia/un-ano-del-hackeo-a-hacienda-asi-ocurrio-el-ataque/7RHNP3KXHBHOVHEZYSTJKYJ6FM/story/",
+    "type": "news"
+   },
+   {
+    "title": "Costa Rica declares national emergency after Conti ransomware attacks",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/costa-rica-declares-national-emergency-after-conti-ransomware-attacks/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "marks-and-spencer-2025",
+  "title": "Ransomware attack on Marks & Spencer",
+  "organisation": "Marks & Spencer",
+  "country": "GB",
+  "countries": [
+   "GB"
+  ],
+  "sector": "retail",
+  "type": "ransomware",
+  "event_date": "2025-04-17",
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": "2025-04-22",
+  "date_note": null,
+  "summary": "Attackers got into Marks & Spencer's network on 17 April 2025 by impersonating someone connected to the company. The retailer announced the incident on 22 April, paused online shopping and had to run food logistics by hand. It is a separate case from the attack on the Co-op the same month.",
+  "consequences": [
+   "Online shopping was paused, with disruption expected into July",
+   "Some food shelves were empty, and manual processes increased waste and logistics costs",
+   "Customer names, dates of birth, contact details and order histories were stolen",
+   "M&S estimated an effect of around GBP 300 million on operating profit before mitigation"
+  ],
+  "technical": "The chairman told Parliament that the entry was social engineering: a sophisticated impersonation that also involved a third party. BleepingComputer reports that an employee password was reset this way and that ransomware was later deployed.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T1656",
+    "name": "Impersonation"
+   },
+   {
+    "id": "T1078",
+    "name": "Valid Accounts"
+   },
+   {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact"
+   }
+  ],
+  "attribution": {
+   "claim": "Believed to be the DragonForce ransomware operation",
+   "by": "M&S chairman Archie Norman, in Parliament",
+   "confidence": "reported",
+   "source_url": "https://www.bleepingcomputer.com/news/security/mands-confirms-social-engineering-led-to-massive-ransomware-attack/"
+  },
+  "mitigations": [
+   "Require strong identity checks before the help desk resets passwords, especially for privileged accounts",
+   "Set the same requirements for outsourced help desks",
+   "Use multi-factor authentication everywhere and monitor risky sign-ins",
+   "Prepare manual ordering and replenishment for food"
+  ],
+  "known_at": [
+   {
+    "date": "2025-04-22",
+    "text": "M&S announced that it was responding to a cyber incident that had disrupted its operations.",
+    "source_url": "https://www.reinsurancene.ws/ms-estimates-300m-hit-to-operating-profit-from-recent-cyberattack/"
+   },
+   {
+    "date": "2025-05-13",
+    "text": "M&S confirmed that customer data had been stolen.",
+    "source_url": "https://techcrunch.com/2025/05/13/marks-spencer-confirms-customers-personal-data-was-stolen-in-hack/"
+   },
+   {
+    "date": "2025-05-21",
+    "text": "M&S estimated the effect on operating profit at around GBP 300 million.",
+    "source_url": "https://therecord.media/marks-spencer-cyberattack-hit-to-profits-300m"
+   },
+   {
+    "date": "2025-07-08",
+    "text": "The chairman told Parliament about the impersonation on 17 April.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mands-confirms-social-engineering-led-to-massive-ransomware-attack/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Retail cyber attacks: NCA arrest four for attacks on M&S, Co-op and Harrods",
+    "publisher": "National Crime Agency",
+    "url": "https://www.nationalcrimeagency.gov.uk/news/retail-cyber-attacks-nca-arrest-four-for-attacks-on-m-s-co-op-and-harrods",
+    "type": "official"
+   },
+   {
+    "title": "M&S says cyberattack will hit profits by £300 million, disruption to last until July",
+    "publisher": "The Record",
+    "url": "https://therecord.media/marks-spencer-cyberattack-hit-to-profits-300m",
+    "type": "news"
+   },
+   {
+    "title": "Marks & Spencer confirms customers' personal data was stolen in hack",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/05/13/marks-spencer-confirms-customers-personal-data-was-stolen-in-hack/",
+    "type": "news"
+   },
+   {
+    "title": "M&S confirms social engineering led to massive ransomware attack",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mands-confirms-social-engineering-led-to-massive-ransomware-attack/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "co-op-uk-2025",
+  "title": "Cyber attack on the Co-op Group (UK)",
+  "organisation": "The Co-operative Group",
+  "country": "GB",
+  "countries": [
+   "GB"
+  ],
+  "sector": "retail",
+  "type": "data-breach",
+  "event_date": null,
+  "event_end": null,
+  "discovered_date": null,
+  "published_date": null,
+  "date_note": "The attack took place in April 2025; the sources reviewed do not give an exact day.",
+  "summary": "The British Co-op was attacked in April 2025 and took systems offline itself to stop the intruders. That appears to have prevented full encryption, but shelves ran short and member data was stolen. It is a separate case from the attack on Marks & Spencer, and concerns a different company from Coop in Sweden.",
+  "consequences": [
+   "Personal details of all 6.5 million members were stolen; no payment card or transaction data, according to the company",
+   "Reduced availability of goods in food stores",
+   "About GBP 206 million in lost revenue and a GBP 80 million profit effect in the first half of 2025"
+  ],
+  "technical": "The company disconnected systems before ransomware could be deployed across them. The entry route has not been confirmed in the sources reviewed.",
+  "cves": [],
+  "attack_techniques": [],
+  "attribution": {
+   "claim": "Hackers reportedly linked to the Scattered Spider group; no court finding in the sources reviewed",
+   "by": "The Record",
+   "confidence": "reported",
+   "source_url": "https://therecord.media/retailer-the-co-op-cyberattack-lost-revenue"
+  },
+  "mitigations": [
+   "Be ready to disconnect systems quickly, and practise deciding to do so",
+   "Review how the help desk verifies people before password resets",
+   "Check that privileged accounts are used legitimately",
+   "Limit how many member records one account can read"
+  ],
+  "known_at": [
+   {
+    "date": "2025-07-10",
+    "text": "The National Crime Agency arrested four people suspected of the attacks on M&S, the Co-op and Harrods.",
+    "source_url": "https://www.nationalcrimeagency.gov.uk/news/retail-cyber-attacks-nca-arrest-four-for-attacks-on-m-s-co-op-and-harrods"
+   },
+   {
+    "date": "2025-09-25",
+    "text": "The Co-op reported that the attack had cost GBP 206 million in revenue.",
+    "source_url": "https://therecord.media/retailer-the-co-op-cyberattack-lost-revenue"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Retail cyber attacks: NCA arrest four for attacks on M&S, Co-op and Harrods",
+    "publisher": "National Crime Agency",
+    "url": "https://www.nationalcrimeagency.gov.uk/news/retail-cyber-attacks-nca-arrest-four-for-attacks-on-m-s-co-op-and-harrods",
+    "type": "official"
+   },
+   {
+    "title": "Incidents impacting retailers – recommendations from the NCSC",
+    "publisher": "NCSC (UK)",
+    "url": "https://www.ncsc.gov.uk/blog-post/incidents-impacting-retailers",
+    "type": "official"
+   },
+   {
+    "title": "Cyberattack on British retailer Co-op shaved about $275 million from revenues, company says",
+    "publisher": "The Record",
+    "url": "https://therecord.media/retailer-the-co-op-cyberattack-lost-revenue",
+    "type": "news"
+   },
+   {
+    "title": "Empty shelves, empty coffers: Co-op pegs cyber hit at £80m",
+    "publisher": "The Register",
+    "url": "https://www.theregister.com/2025/09/25/empty_shelves_empty_coffers_coop/",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "france-supermarket-refrigeration-2026",
+  "title": "Sabotage of refrigeration systems at French supermarkets",
+  "organisation": null,
+  "country": "FR",
+  "countries": [
+   "FR"
+  ],
+  "sector": "retail",
+  "type": "sabotage",
+  "event_date": "2026-10-11",
+  "event_end": "2026-10-12",
+  "discovered_date": "2026-10-12",
+  "published_date": "2026-10-12",
+  "date_note": "The attack took place during the night of 11-12 October 2026. Early store counts varied and were often lower; the French government says more than 700 sites.",
+  "summary": "During the night of 11-12 October 2026, attackers took over internet-connected refrigeration controllers at about 700 retail sites in France and changed the defrost settings so that fridges and freezers warmed up. Food was spoiled and fires broke out. France has formally attributed the attacks to a unit of Iran's Revolutionary Guard Corps, which Iran denies.",
+  "consequences": [
+   "More than 700 retail sites were targeted, among them Intermarché, Coopérative U, Carrefour and E.Leclerc stores",
+   "Refrigerators and freezers warmed up instead of cooling; some reached 50°C",
+   "At least 15 fires were reported",
+   "Food losses were estimated at tens of millions of euros"
+  ],
+  "technical": "The affected remote controllers (Danfoss AK-SM and AK-SC, Copeland xweb and Dixell xweb) could be reached directly from the internet. The head of ANSSI said the cause was basic security failings such as direct exposure and weak passwords, not the vulnerabilities researchers had published.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T0883",
+    "name": "Internet Accessible Device"
+   },
+   {
+    "id": "T0831",
+    "name": "Manipulation of Control"
+   }
+  ],
+  "attribution": {
+   "claim": "Shahid Kaveh, a cyber unit affiliated with Iran's Islamic Revolutionary Guard Corps (denied by Iran)",
+   "by": "French government",
+   "confidence": "official",
+   "source_url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france"
+  },
+  "mitigations": [
+   "Remove refrigeration controllers from the open internet and use a VPN",
+   "Change default and weak passwords and set the strictest security level",
+   "Update firmware, and replace equipment that no longer gets updates",
+   "Check all settings, especially defrost schedules, after an incident",
+   "Use independent temperature alarms"
+  ],
+  "known_at": [
+   {
+    "date": "2026-10-12",
+    "text": "CERT-FR published its alert on compromised refrigeration controllers.",
+    "source_url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-012/"
+   },
+   {
+    "date": "2026-10-13",
+    "text": "Hundreds of stores were reported affected, with fires and food losses; the Paris prosecutor confirmed the attack.",
+    "source_url": "https://www.aljazeera.com/news/2026/10/13/unprecedented-cyberattack-hits-french-supermarkets-causing-food-losses"
+   },
+   {
+    "date": "2026-10-21",
+    "text": "The head of ANSSI told the Senate that basic security failings were to blame.",
+    "source_url": "https://www.24matins.fr/frigos-pirates-en-supermarche-lanssi-denonce-des-erreurs-basiques-1422863"
+   },
+   {
+    "date": "2026-11-09",
+    "text": "France attributed the attacks to the Shahid Kaveh unit of the Iranian Revolutionary Guard Corps.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (CERTFR-2026-ALE-012)",
+    "publisher": "CERT-FR",
+    "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+    "type": "official"
+   },
+   {
+    "title": "Declaration of attribution to Iran of cyber attacks against France",
+    "publisher": "French Ministry for Europe and Foreign Affairs",
+    "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+    "type": "official"
+   },
+   {
+    "title": "France blames Iranian hackers for supermarket attacks that sparked fires",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires",
+    "type": "news"
+   },
+   {
+    "title": "Iran denies it was behind cyber fridge attacks targeting France",
+    "publisher": "NPR / KUOW",
+    "url": "https://www.kuow.org/npr-news/2026-11-09/france-accuses-iran-of-cyber-sabotage-in-fridge-attacks",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ },
+ {
+  "id": "europe-supermarket-refrigeration-2026",
+  "title": "Second wave of attacks on store refrigeration in Europe, including ICA and Coop in Sweden",
+  "organisation": null,
+  "country": null,
+  "countries": [
+   "BE",
+   "SE",
+   "NL",
+   "LU",
+   "IE",
+   "EE",
+   "FI",
+   "IT",
+   "PT",
+   "DE",
+   "RO"
+  ],
+  "sector": "retail",
+  "type": "sabotage",
+  "event_date": "2026-11-01",
+  "event_end": "2026-11-02",
+  "discovered_date": "2026-11-02",
+  "published_date": "2026-11-02",
+  "date_note": "The attacks took place during the night of 1-2 November 2026. Kept separate from the October attacks in France.",
+  "summary": "Three weeks after the French attacks, refrigeration systems were tampered with in stores in at least eleven European countries during the night of 1-2 November 2026. In Sweden, Coop reported 7 affected stores out of more than 800, and ICA a small number outside its central network. France's formal attribution covers only the October attacks, and who was behind this wave has not been officially established.",
+  "consequences": [
+   "Fridges and freezers were switched off, set to defrost or in one Swedish store began to generate heat",
+   "Belgium was among the hardest hit, with dozens of stores affected",
+   "At least 17 companies in the Netherlands were attacked, according to Danfoss",
+   "Food had to be thrown away in several countries"
+  ],
+  "technical": "Attackers changed temperature settings remotely. Danfoss said the Dutch systems were not on a secured network and used a default password. Coop said its affected units were connected through old 4G networks.",
+  "cves": [],
+  "attack_techniques": [
+   {
+    "id": "T0883",
+    "name": "Internet Accessible Device"
+   },
+   {
+    "id": "T0812",
+    "name": "Default Credentials"
+   },
+   {
+    "id": "T0831",
+    "name": "Manipulation of Control"
+   }
+  ],
+  "attribution": {
+   "claim": "Iran called \"very likely\" by the Belgian interior minister; the foreign minister said the evidence was insufficient",
+   "by": "Belgian ministers, reported by Reuters",
+   "confidence": "disputed",
+   "source_url": "https://www.thestar.com.my/news/world/2026/11/13/belgian-ministers-at-odds-over-iran039s-alleged-role-in-refrigerator-cyberattacks"
+  },
+  "mitigations": [
+   "Make an inventory of which refrigeration and building systems are connected to the internet",
+   "Disconnect them, or allow access only through a VPN",
+   "Change default passwords and update the controllers",
+   "Include independent store owners and refrigeration contractors in security requirements",
+   "Have a routine for moving food and checking temperatures"
+  ],
+  "known_at": [
+   {
+    "date": "2026-11-02",
+    "text": "ICA, Coop, Ahold Delhaize, Carrefour and others confirmed problems; the Swedish NCSC said it was following the incidents.",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/"
+   },
+   {
+    "date": "2026-11-03",
+    "text": "Germany, Romania and the UK also reported cases, and the EU said the incidents were not isolated.",
+    "source_url": "https://www.aljazeera.com/news/2026/11/04/eu-urges-action-as-germany-romania-and-uk-report-supermarket-cyberattacks"
+   },
+   {
+    "date": "2026-11-13",
+    "text": "Belgian ministers disagreed in public on whether Iran was behind the attacks.",
+    "source_url": "https://www.thestar.com.my/news/world/2026/11/13/belgian-ministers-at-odds-over-iran039s-alleged-role-in-refrigerator-cyberattacks"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cyberangrepp mot uppkopplade frys- och kylsystem",
+    "publisher": "Nationellt cybersäkerhetscenter (NCSC), Sweden",
+    "url": "https://www.ncsc.se/sv/aktuellt/cyberangrepp-mot-kylsystem/",
+    "type": "official"
+   },
+   {
+    "title": "Hackers disrupt refrigeration systems at European supermarkets",
+    "publisher": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/",
+    "type": "news"
+   },
+   {
+    "title": "EU urges action as Germany, Romania and UK report supermarket cyberattacks",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/04/eu-urges-action-as-germany-romania-and-uk-report-supermarket-cyberattacks",
+    "type": "news"
+   },
+   {
+    "title": "Ook Nederlandse koelsystemen doelwit van cyberaanval",
+    "publisher": "IO+",
+    "url": "https://ioplus.nl/nl/posts/ook-nederlandse-koelsystemen-doelwit-van-cyberaanval",
+    "type": "news"
+   }
+  ],
+  "verified_on": "2026-12-30"
+ }
+]

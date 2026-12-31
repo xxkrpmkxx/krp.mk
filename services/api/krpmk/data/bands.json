@@ -1,0 +1,862 @@
+[
+  {
+    "id": "vlf-submarine",
+    "name": "VLF long-range and submarine links",
+    "low_hz": 3000,
+    "high_hz": 30000,
+    "service": "mobile",
+    "region": "global",
+    "summary": "Very low frequencies travel around obstacles and tens of metres down into sea water, so navies use them to reach submerged submarines. The preserved Swedish transmitter at Grimeton also belongs to this band.",
+    "note": "This is the whole ITU VLF band, not a single allocation.",
+    "modes": [],
+    "source": {
+      "title": "Very low frequency (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Very_low_frequency"
+    }
+  },
+  {
+    "id": "lf-time-signals",
+    "name": "Longwave time signals",
+    "low_hz": 40000,
+    "high_hz": 77500,
+    "service": "time",
+    "region": "global",
+    "summary": "Coded time stations that set radio-controlled clocks: JJY on 40 and 60 kHz, MSF and WWVB on 60 kHz, and DCF77 on 77.5 kHz. In mainland Europe most such clocks follow DCF77.",
+    "note": "The limits are the lowest and highest station frequency listed, not a formal allocation.",
+    "modes": [
+      "A1B"
+    ],
+    "source": {
+      "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+      "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+    }
+  },
+  {
+    "id": "rfid-lf",
+    "name": "Low-frequency RFID and animal tags",
+    "low_hz": 125000,
+    "high_hz": 134200,
+    "service": "ism",
+    "region": "global",
+    "summary": "Short-range inductive tags, used for older door cards and for animal microchips. Animal identification under ISO 11784/11785 uses 134.2 kHz.",
+    "note": "Some tags also use 140-148.5 kHz.",
+    "modes": [],
+    "source": {
+      "title": "Radio-frequency identification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Radio-frequency_identification"
+    }
+  },
+  {
+    "id": "longwave-broadcast",
+    "name": "Longwave broadcasting",
+    "low_hz": 148500,
+    "high_hz": 283500,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "AM broadcasting that follows the ground for very long distances. Few stations remain: as of September 2026 only Romania, Poland, Algeria and Mongolia were listed as still using the band.",
+    "note": "Used for broadcasting only in ITU Region 1. BBC Radio 4 on 198 kHz closed in June 2026.",
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Longwave (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Longwave"
+    }
+  },
+  {
+    "id": "navtex",
+    "name": "NAVTEX maritime safety text",
+    "low_hz": 490000,
+    "high_hz": 518000,
+    "service": "maritime",
+    "region": "global",
+    "summary": "Automatic text broadcasts with navigation warnings, weather and urgent safety messages for ships. 518 kHz carries the international service in English; 490 kHz carries national-language messages.",
+    "note": "Two channels, 490 and 518 kHz, not one continuous band.",
+    "modes": [
+      "FSK"
+    ],
+    "source": {
+      "title": "NAVTEX (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/NAVTEX"
+    }
+  },
+  {
+    "id": "mediumwave-r1",
+    "name": "Mediumwave (AM) broadcasting, Europe and Africa",
+    "low_hz": 526500,
+    "high_hz": 1606500,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "The classic AM band. By day you mostly hear nearby stations; after dark, signals reflected by the ionosphere can arrive from well over a thousand kilometres away.",
+    "note": "Channels are 9 kHz apart. Many European countries have closed or cut back their transmitters since the 2010s.",
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Medium wave (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medium_wave"
+    }
+  },
+  {
+    "id": "amateur-160m-r1",
+    "name": "160 m amateur band, Region 1",
+    "low_hz": 1810000,
+    "high_hz": 1850000,
+    "service": "amateur",
+    "region": "ITU-R1",
+    "summary": "The \"top band\" just above mediumwave, mainly a night-time band for longer distances. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Region 1 has 1810-1850 kHz as its core. The Swedish plan also lists amateur use at 1850-2000 kHz. Regions 2 and 3 have 1800-2000 kHz.",
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "160-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/160-meter_band"
+    }
+  },
+  {
+    "id": "amateur-80m-r1",
+    "name": "80 m amateur band, Region 1",
+    "low_hz": 3500000,
+    "high_hz": 3800000,
+    "service": "amateur",
+    "region": "ITU-R1",
+    "summary": "An evening and night band for contacts within a country and to its neighbours, with longer distances possible after sunset. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Region 2 generally has 3500-4000 kHz and Region 3 3500-3900 kHz. National limits vary.",
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "80-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/80-meter_band"
+    }
+  },
+  {
+    "id": "amateur-60m",
+    "name": "60 m amateur band",
+    "low_hz": 5351500,
+    "high_hz": 5366500,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A 15 kHz wide shared band agreed worldwide in 2015. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Secondary allocation. Some countries grant other or additional 5 MHz channels.",
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "60-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/60-meter_band"
+    }
+  },
+  {
+    "id": "shortwave-49m",
+    "name": "49 m shortwave broadcast band",
+    "low_hz": 5900000,
+    "high_hz": 6200000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "International AM broadcasting that works well at night all year round. Long-distance reception by day is poor.",
+    "note": null,
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "amateur-40m-r1",
+    "name": "40 m amateur band, Region 1",
+    "low_hz": 7000000,
+    "high_hz": 7200000,
+    "service": "amateur",
+    "region": "ITU-R1",
+    "summary": "A dependable band for medium distances by day and long distances at night. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Region 2 has 7000-7300 kHz. In Regions 1 and 3, broadcasters use the part above 7200 kHz.",
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "40-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/40-meter_band"
+    }
+  },
+  {
+    "id": "shortwave-41m",
+    "name": "41 m shortwave broadcast band",
+    "low_hz": 7200000,
+    "high_hz": 7450000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "International broadcasting just above the 40 m amateur band, with reasonably good night reception.",
+    "note": "In Region 2, 7200-7300 kHz is amateur radio instead.",
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "shortwave-31m",
+    "name": "31 m shortwave broadcast band",
+    "low_hz": 9400000,
+    "high_hz": 9900000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "The most heavily used shortwave broadcast band, good at night throughout the year.",
+    "note": null,
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "amateur-30m",
+    "name": "30 m amateur band",
+    "low_hz": 10100000,
+    "high_hz": 10150000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A narrow band shared with other services and used mainly for Morse and narrow digital signals. In most countries voice is not used here. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "digital"
+    ],
+    "source": {
+      "title": "30-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/30-meter_band"
+    }
+  },
+  {
+    "id": "shortwave-25m",
+    "name": "25 m shortwave broadcast band",
+    "low_hz": 11600000,
+    "high_hz": 12100000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "International broadcasting that is generally best in summer, and around sunrise and sunset all year.",
+    "note": null,
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "nfc-rfid-hf",
+    "name": "NFC and contactless cards",
+    "low_hz": 13553000,
+    "high_hz": 13567000,
+    "service": "ism",
+    "region": "global",
+    "summary": "Contactless cards, phone payments and tags that work over a few centimetres, centred on 13.56 MHz.",
+    "note": "Nominal ISM limits. Actual tag signals can spread wider.",
+    "modes": [],
+    "source": {
+      "title": "ISM radio band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ISM_radio_band"
+    }
+  },
+  {
+    "id": "amateur-20m",
+    "name": "20 m amateur band",
+    "low_hz": 14000000,
+    "high_hz": 14350000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "One of the most popular bands for worldwide contacts. The international beacon network transmits on 14.100 MHz. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "20-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/20-meter_band"
+    }
+  },
+  {
+    "id": "shortwave-19m",
+    "name": "19 m shortwave broadcast band",
+    "low_hz": 15100000,
+    "high_hz": 15800000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "International broadcasting with good daytime reception, best in summer.",
+    "note": null,
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "shortwave-16m",
+    "name": "16 m shortwave broadcast band",
+    "low_hz": 17480000,
+    "high_hz": 17900000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "A daytime international broadcast band. Night reception changes with the season and is best in summer.",
+    "note": null,
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "Shortwave bands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortwave_bands"
+    }
+  },
+  {
+    "id": "amateur-17m",
+    "name": "17 m amateur band",
+    "low_hz": 18068000,
+    "high_hz": 18168000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A long-distance band added after the 1979 world radio conference. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "WARC bands: 30, 17 and 12 meters (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/17-meter_band"
+    }
+  },
+  {
+    "id": "amateur-15m",
+    "name": "15 m amateur band",
+    "low_hz": 21000000,
+    "high_hz": 21450000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A long-distance shortwave amateur band. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "15-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/15-meter_band"
+    }
+  },
+  {
+    "id": "amateur-12m",
+    "name": "12 m amateur band",
+    "low_hz": 24890000,
+    "high_hz": 24990000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A narrow amateur band near the top of shortwave, added after the 1979 world radio conference. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "SSB",
+      "digital"
+    ],
+    "source": {
+      "title": "WARC bands: 30, 17 and 12 meters (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/17-meter_band"
+    }
+  },
+  {
+    "id": "cb-27mhz",
+    "name": "Citizens band (CB), 27 MHz",
+    "low_hz": 26960000,
+    "high_hz": 27410000,
+    "service": "mobile",
+    "region": "EU",
+    "summary": "Two-way radio open to everyone on 40 channels from 26.965 to 27.405 MHz. No personal licence is needed in Sweden if the equipment follows the rules.",
+    "note": "Swedish limits: 4 W for FM and AM, 12 W peak for SSB. Other countries can differ, for example with extra UK and Russian channels.",
+    "modes": [
+      "FM",
+      "AM",
+      "SSB"
+    ],
+    "source": {
+      "title": "PTSFS 2025:1, licence-exempt radio transmitters (PTS)",
+      "url": "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf"
+    }
+  },
+  {
+    "id": "amateur-10m",
+    "name": "10 m amateur band",
+    "low_hz": 28000000,
+    "high_hz": 29700000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "Quiet for long periods, then open to very long distances by day when solar activity is high. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": null,
+    "modes": [
+      "CW",
+      "SSB",
+      "FM",
+      "digital"
+    ],
+    "source": {
+      "title": "10-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/10-meter_band"
+    }
+  },
+  {
+    "id": "amateur-6m-r1",
+    "name": "6 m amateur band, Sweden",
+    "low_hz": 50000000,
+    "high_hz": 52000000,
+    "service": "amateur",
+    "region": "ITU-R1",
+    "summary": "The \"magic band\": mostly local, but in early summer it can suddenly carry signals up to about 2500 km in one hop. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "50-52 MHz is the Swedish limit. Regions 2 and 3 have 50-54 MHz, and access varies within Region 1.",
+    "modes": [
+      "CW",
+      "SSB",
+      "FM",
+      "digital"
+    ],
+    "source": {
+      "title": "6-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/6-meter_band"
+    }
+  },
+  {
+    "id": "fm-broadcast-r1",
+    "name": "FM broadcasting (Band II)",
+    "low_hz": 87500000,
+    "high_hz": 108000000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "Ordinary FM radio with local and national stations.",
+    "note": "The Americas use 88-108 MHz and Japan 76-95 MHz.",
+    "modes": [
+      "FM"
+    ],
+    "source": {
+      "title": "FM broadcast band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/FM_broadcast_band"
+    }
+  },
+  {
+    "id": "airband-voice",
+    "name": "Airband voice",
+    "low_hz": 117975000,
+    "high_hz": 137000000,
+    "service": "aviation",
+    "region": "global",
+    "summary": "AM voice between pilots and air traffic control. 121.5 MHz is the emergency frequency. Check local rules before listening; transmitting without authorisation is illegal in most of them.",
+    "note": "Europe is moving to narrow 8.33 kHz channels; 25 kHz steps are common elsewhere.",
+    "modes": [
+      "AM"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "weather-satellites-137",
+    "name": "Weather satellites, 137 MHz",
+    "low_hz": 137000000,
+    "high_hz": 138000000,
+    "service": "satellite",
+    "region": "global",
+    "summary": "Russian Meteor-M satellites send live pictures of the Earth here, and simple home equipment can decode them. NOAA's analogue picture service in this band ended when its last old satellites were retired in August 2025.",
+    "note": "Shared with other satellite downlinks.",
+    "modes": [
+      "LRPT"
+    ],
+    "source": {
+      "title": "LRPT (Signal Identification Wiki)",
+      "url": "https://www.sigidwiki.com/wiki/Low_Rate_Picture_Transmission_(LRPT)"
+    }
+  },
+  {
+    "id": "amateur-2m-r1",
+    "name": "2 m amateur band, Region 1",
+    "low_hz": 144000000,
+    "high_hz": 146000000,
+    "service": "amateur",
+    "region": "ITU-R1",
+    "summary": "Mostly local contacts, plus amateur satellites and the space station on 145.800 MHz. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Regions 2 and 3 have 144-148 MHz.",
+    "modes": [
+      "FM",
+      "SSB",
+      "CW",
+      "digital"
+    ],
+    "source": {
+      "title": "2-meter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/2-meter_band"
+    }
+  },
+  {
+    "id": "marine-vhf",
+    "name": "Marine VHF radio",
+    "low_hz": 156000000,
+    "high_hz": 174000000,
+    "service": "maritime",
+    "region": "global",
+    "summary": "Ship-to-ship and ship-to-shore voice. Channel 16 on 156.8 MHz is the international distress and calling channel.",
+    "note": "The source gives this full range, but the band is shared: the marine channels in the Swedish plan lie at about 156-162 MHz.",
+    "modes": [
+      "FM"
+    ],
+    "source": {
+      "title": "Marine VHF radio (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marine_VHF_radio"
+    }
+  },
+  {
+    "id": "ais",
+    "name": "Ship tracking (AIS)",
+    "low_hz": 161962500,
+    "high_hz": 162037500,
+    "service": "maritime",
+    "region": "global",
+    "summary": "Ships broadcast their identity and position on two channels, 161.975 and 162.025 MHz, for collision avoidance and traffic services.",
+    "note": "Limits are the outer edges of the two 25 kHz channels.",
+    "modes": [
+      "digital"
+    ],
+    "source": {
+      "title": "Automatic identification system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Automatic_identification_system"
+    }
+  },
+  {
+    "id": "dab-band3",
+    "name": "Digital radio (DAB, Band III)",
+    "low_hz": 174000000,
+    "high_hz": 240000000,
+    "service": "broadcast",
+    "region": "EU",
+    "summary": "Digital radio, sent as multiplexes that each carry several programmes.",
+    "note": "In the Swedish plan this range is also open to digital television. The Americas use 174-216 MHz for television.",
+    "modes": [
+      "DAB",
+      "DAB+"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "amateur-70cm",
+    "name": "70 cm amateur band",
+    "low_hz": 430000000,
+    "high_hz": 440000000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "Local voice through repeaters, amateur satellites and experiments. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Sweden allows amateurs 432-438 MHz only. The United States allows 420-450 MHz.",
+    "modes": [
+      "FM",
+      "SSB",
+      "CW",
+      "digital"
+    ],
+    "source": {
+      "title": "70-centimeter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/70-centimeter_band"
+    }
+  },
+  {
+    "id": "ism-433",
+    "name": "433 MHz short-range devices",
+    "low_hz": 433050000,
+    "high_hz": 434790000,
+    "service": "ism",
+    "region": "ITU-R1",
+    "summary": "Low-power devices such as car key remotes and other remote controls. LoRa equipment can use the range too.",
+    "note": "An ISM band in Region 1 only. Sweden allows 15 mW e.r.p. without a licence for general devices.",
+    "modes": [
+      "LoRa"
+    ],
+    "source": {
+      "title": "LPD433 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LPD433"
+    }
+  },
+  {
+    "id": "pmr446",
+    "name": "PMR446 walkie-talkies",
+    "low_hz": 446000000,
+    "high_hz": 446200000,
+    "service": "mobile",
+    "region": "EU",
+    "summary": "Licence-free handheld radios for short distances, up to 500 mW with a fixed-on antenna.",
+    "note": "A European arrangement.",
+    "modes": [
+      "FM",
+      "DMR",
+      "dPMR"
+    ],
+    "source": {
+      "title": "PTSFS 2025:1, licence-exempt radio transmitters (PTS)",
+      "url": "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf"
+    }
+  },
+  {
+    "id": "srd-868",
+    "name": "868 MHz short-range devices and LoRa",
+    "low_hz": 863000000,
+    "high_hz": 870000000,
+    "service": "ism",
+    "region": "EU",
+    "summary": "Alarms, sensors and LoRaWAN networks. The common LoRaWAN channels are 868.1, 868.3 and 868.5 MHz.",
+    "note": "Split into sub-bands with different power and transmit-time limits. In Sweden, 868.0-868.6 MHz allows 25 mW e.r.p. for general devices.",
+    "modes": [
+      "LoRa",
+      "FSK"
+    ],
+    "source": {
+      "title": "LoRa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/LoRa"
+    }
+  },
+  {
+    "id": "rfid-uhf-eu",
+    "name": "UHF RFID, Europe",
+    "low_hz": 865000000,
+    "high_hz": 868000000,
+    "service": "ism",
+    "region": "EU",
+    "summary": "Long-range tags for goods and logistics, readable from several metres away.",
+    "note": "North America uses 902-928 MHz.",
+    "modes": [],
+    "source": {
+      "title": "Radio-frequency identification (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Radio-frequency_identification"
+    }
+  },
+  {
+    "id": "ism-915",
+    "name": "915 MHz ISM band and LoRa",
+    "low_hz": 902000000,
+    "high_hz": 928000000,
+    "service": "ism",
+    "region": "ITU-R2",
+    "summary": "The American counterpart to Europe's 868 MHz range, used by LoRa, RFID tags and radio amateurs.",
+    "note": "Not an ISM band in Region 1. Equipment made for it should not be used to transmit in Europe.",
+    "modes": [
+      "LoRa",
+      "FSK"
+    ],
+    "source": {
+      "title": "ISM radio band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/ISM_radio_band"
+    }
+  },
+  {
+    "id": "adsb-1090",
+    "name": "Aircraft transponders and ADS-B",
+    "low_hz": 1086000000,
+    "high_hz": 1094000000,
+    "service": "aviation",
+    "region": "global",
+    "summary": "Aircraft announce their identity, position, altitude and speed on 1090 MHz. Receivers on the ground can use this to track them.",
+    "note": "The United States also uses 978 MHz for aircraft at lower altitudes.",
+    "modes": [
+      "ADS-B",
+      "Mode S"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "gnss-l5",
+    "name": "Satellite navigation, L5 / E5",
+    "low_hz": 1164000000,
+    "high_hz": 1215000000,
+    "service": "navigation",
+    "region": "global",
+    "summary": "The newer civil navigation signals: GPS L5 and Galileo E5a, both centred on 1176.45 MHz.",
+    "note": null,
+    "modes": [
+      "spread spectrum"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "gnss-l2",
+    "name": "Satellite navigation, L2",
+    "low_hz": 1215000000,
+    "high_hz": 1260000000,
+    "service": "navigation",
+    "region": "global",
+    "summary": "The second GPS frequency, 1227.60 MHz, which lets receivers correct for delays in the ionosphere. GLONASS sits just above it.",
+    "note": "Shared with radar.",
+    "modes": [
+      "spread spectrum"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "amateur-23cm",
+    "name": "23 cm amateur band",
+    "low_hz": 1240000000,
+    "high_hz": 1300000000,
+    "service": "amateur",
+    "region": "global",
+    "summary": "A microwave amateur band for voice, data, television and experiments. Anyone can listen; transmitting takes an amateur certificate in Sweden.",
+    "note": "Secondary allocation shared with radar and satellite navigation, including Galileo E6.",
+    "modes": [
+      "FM",
+      "SSB",
+      "CW",
+      "digital"
+    ],
+    "source": {
+      "title": "23-centimeter band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/23-centimeter_band"
+    }
+  },
+  {
+    "id": "hydrogen-line",
+    "name": "Hydrogen line and radio astronomy",
+    "low_hz": 1400000000,
+    "high_hz": 1427000000,
+    "service": "science",
+    "region": "global",
+    "summary": "A protected listening band around the natural 1420.4 MHz signal from hydrogen in space. Astronomers use it to map the Milky Way.",
+    "note": "Reserved for passive use. Onsala Space Observatory is named as a user in the Swedish plan.",
+    "modes": [],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "gnss-l1",
+    "name": "Satellite navigation, L1 / E1",
+    "low_hz": 1559000000,
+    "high_hz": 1610000000,
+    "service": "navigation",
+    "region": "global",
+    "summary": "The main satellite navigation frequency, 1575.42 MHz for both GPS and Galileo. GLONASS uses the upper part.",
+    "note": null,
+    "modes": [
+      "spread spectrum"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "ism-2400",
+    "name": "2.4 GHz Wi-Fi and Bluetooth",
+    "low_hz": 2400000000,
+    "high_hz": 2483500000,
+    "service": "ism",
+    "region": "global",
+    "summary": "Wi-Fi, Bluetooth, Zigbee and microwave ovens all share this range.",
+    "note": "The full worldwide ISM band runs to 2500 MHz. Usable Wi-Fi channels vary by country.",
+    "modes": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "source": {
+      "title": "PTSFS 2025:2, the Swedish frequency plan (PTS)",
+      "url": "https://www.pts.se/contentassets/741c9d2c91284286a22e307bd41a4fb6/post-och-telestyrelsens-allmanna-rad-ptsfs-2025-2-om-den-svenska-frekvensplanen.pdf"
+    }
+  },
+  {
+    "id": "wifi-5ghz-eu",
+    "name": "5 GHz Wi-Fi, Europe",
+    "low_hz": 5150000000,
+    "high_hz": 5725000000,
+    "service": "ism",
+    "region": "EU",
+    "summary": "Wi-Fi channels above the crowded 2.4 GHz range.",
+    "note": "Two parts: 5150-5350 MHz, mainly indoors, and 5470-5725 MHz. The gap between them is not for Wi-Fi.",
+    "modes": [
+      "Wi-Fi"
+    ],
+    "source": {
+      "title": "PTSFS 2025:1, licence-exempt radio transmitters (PTS)",
+      "url": "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf"
+    }
+  },
+  {
+    "id": "wifi-6ghz-eu",
+    "name": "6 GHz Wi-Fi, Europe",
+    "low_hz": 5945000000,
+    "high_hz": 6425000000,
+    "service": "ism",
+    "region": "EU",
+    "summary": "The range used by Wi-Fi 6E and Wi-Fi 7. European rules allow low power indoors and very low power for portable devices.",
+    "note": null,
+    "modes": [
+      "Wi-Fi"
+    ],
+    "source": {
+      "title": "PTSFS 2025:1, licence-exempt radio transmitters (PTS)",
+      "url": "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf"
+    }
+  },
+  {
+    "id": "deep-space-x",
+    "name": "Deep-space X-band downlink",
+    "low_hz": 8400000000,
+    "high_hz": 8450000000,
+    "service": "satellite",
+    "region": "global",
+    "summary": "Distant spacecraft talk to Earth here, including Voyager 1. NASA receives them with the large dishes of its Deep Space Network.",
+    "note": "The wider allocation is 8400-8500 MHz; the lower half is limited to deep-space use.",
+    "modes": [],
+    "source": {
+      "title": "ERC Report 25, European Common Allocation Table (CEPT/ECC)",
+      "url": "https://docdb.cept.org/download/4316"
+    }
+  },
+  {
+    "id": "satellite-tv-ku-eu",
+    "name": "Satellite television, Europe",
+    "low_hz": 10700000000,
+    "high_hz": 12750000000,
+    "service": "broadcast",
+    "region": "ITU-R1",
+    "summary": "Television and radio sent directly to home dishes, for example from the Astra satellites.",
+    "note": "In Region 2, 12.2-12.7 GHz is the direct broadcast part.",
+    "modes": [],
+    "source": {
+      "title": "Ku band (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ku_band"
+    }
+  }
+]

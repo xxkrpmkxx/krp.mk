@@ -1,0 +1,880 @@
+[
+ {
+  "id": "buzzer-voice",
+  "kind": "sound",
+  "title": "The Buzzer breaks its silence",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A Russian voice reads a coded message over the endless buzzing. Nobody outside knows what it means.",
+  "place": "4625 kHz",
+  "when": "2013-01-24",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Buzzer_2013_01_24.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buzzer_2013_01_24.ogg",
+  "credit": "Cqeme, Wikimedia Commons",
+  "license": "CC0",
+  "signal": "signal:the-buzzer"
+ },
+ {
+  "id": "buzzer-music",
+  "kind": "sound",
+  "title": "Somebody hijacks The Buzzer",
+  "themes": [
+   "spooky"
+  ],
+  "text": "Pirates play music on top of the Russian military channel.",
+  "place": "4625 kHz",
+  "when": "2024-07-29",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/4625.00KHZ_20240729_EST034312.wav",
+  "page": "https://commons.wikimedia.org/wiki/File:4625.00KHZ_20240729_EST034312.wav",
+  "credit": "Lynch58, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "signal": "signal:the-buzzer"
+ },
+ {
+  "id": "pip-voice",
+  "kind": "sound",
+  "title": "The Pip speaks",
+  "themes": [
+   "spooky"
+  ],
+  "text": "The Buzzer's sister station stops pipping, and a voice comes on.",
+  "place": "Shortwave",
+  "when": "2026-08-18",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/The_Pip_Voice_Recording.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Pip_Voice_Recording.ogg",
+  "credit": "Vanccouverite, Wikimedia Commons",
+  "license": "CC0",
+  "signal": "signal:the-pip"
+ },
+ {
+  "id": "squeaky",
+  "kind": "sound",
+  "title": "The Squeaky Wheel",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A third Russian channel marker, named after the sound it makes.",
+  "place": "Shortwave",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/S32_sample.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:S32_sample.ogg",
+  "credit": "Priyom.org",
+  "license": "CC BY-SA 4.0",
+  "signal": null
+ },
+ {
+  "id": "poacher",
+  "kind": "sound",
+  "title": "Lincolnshire Poacher",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A jolly folk tune, then an English voice reading numbers. Thought to be messages to spies. It went quiet in 2008.",
+  "place": "Shortwave",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Poacher.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Poacher.ogg",
+  "credit": "Oona Räisänen, Wikimedia Commons",
+  "license": "Public domain",
+  "signal": "signal:lincolnshire-poacher"
+ },
+ {
+  "id": "cherry-ripe",
+  "kind": "sound",
+  "title": "Cherry Ripe",
+  "themes": [
+   "spooky"
+  ],
+  "text": "The Poacher's twin, aimed at Asia. A tune, and then only numbers.",
+  "place": "Shortwave",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Cherry_Ripe_%28number_station%29.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cherry_Ripe_(number_station).ogg",
+  "credit": "Chrumps, Wikimedia Commons",
+  "license": "CC0",
+  "signal": null
+ },
+ {
+  "id": "gong",
+  "kind": "sound",
+  "title": "The Gong",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A numbers station run by the East German secret service. It opens with bell strokes.",
+  "place": "East Germany",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Gong_numbers_station.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gong_numbers_station.ogg",
+  "credit": "Unknown, Wikimedia Commons",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "russian-man",
+  "kind": "sound",
+  "title": "Russian Man signs off",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A voice ends its list of numbers and disappears.",
+  "place": "13440 kHz",
+  "when": "2013-04-23",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Russian_Man_signoff_2013-04-23.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian_Man_signoff_2013-04-23.ogg",
+  "credit": "CodeCat, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "signal": null
+ },
+ {
+  "id": "german-lady",
+  "kind": "sound",
+  "title": "German voice counting",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A woman's voice reads numbers in German to somebody who has the key.",
+  "place": "Shortwave",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/12_03_23_1930z_G06.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:12_03_23_1930z_G06.ogg",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "farsi",
+  "kind": "sound",
+  "title": "Persian numbers",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A numbers station in Persian, picked up in Iran in March 2026.",
+  "place": "7842 kHz",
+  "when": "2026-03-11",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/V32_Farsi_numbers_station_recording%2C_7842_kHz%2C_March_2026.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:V32_Farsi_numbers_station_recording,_7842_kHz,_March_2026.ogg",
+  "credit": "آه, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "signal": null
+ },
+ {
+  "id": "hm01-rec",
+  "kind": "sound",
+  "title": "Cuban numbers",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A Spanish voice reads numbers, and bursts of data carry the rest.",
+  "place": "Shortwave",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Estacion_de_n%C3%BAmeros_HM01.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Estacion_de_números_HM01.ogg",
+  "credit": "Rayo v.2.0, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "signal": "signal:hm01"
+ },
+ {
+  "id": "woodpecker",
+  "kind": "sound",
+  "title": "The Russian Woodpecker",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A giant Soviet radar hammers its way across the world's radios.",
+  "place": "Ukraine",
+  "when": "1984",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Woodpecker.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woodpecker.ogg",
+  "credit": "Rolypolyman, Wikimedia Commons",
+  "license": "Public domain",
+  "signal": "signal:duga-woodpecker"
+ },
+ {
+  "id": "jammer",
+  "kind": "sound",
+  "title": "A siren to drown a voice",
+  "themes": [
+   "spooky"
+  ],
+  "text": "A jammer howls over a radio station so that nobody will hear it.",
+  "place": "Vietnam",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Vietnamese_siren_jammer.wav",
+  "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_siren_jammer.wav",
+  "credit": "NVBCCN, Wikimedia Commons",
+  "license": "CC0",
+  "signal": null
+ },
+ {
+  "id": "bloop",
+  "kind": "sound",
+  "title": "The Bloop",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "One of the loudest sounds ever caught under the sea. It was a mystery for years. NOAA now says it was ice breaking. Played 16 times faster than it was, or you couldn't hear it.",
+  "place": "South Pacific",
+  "when": "1997",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bloop_real.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bloop_real.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "julia",
+  "kind": "sound",
+  "title": "Julia",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "Something moans in the deep. NOAA believes a huge iceberg had run aground. Played 16 times faster than it was, or you couldn't hear it.",
+  "place": "Off Antarctica",
+  "when": "1999",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Julia_sound.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Julia_sound.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "slow-down",
+  "kind": "sound",
+  "title": "Slow Down",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "A sound that sinks for minutes. Probably ice dragging along the sea floor.",
+  "place": "Pacific",
+  "when": "1997",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Slowdown.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Slowdown.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "train",
+  "kind": "sound",
+  "title": "Train",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "It sounds like a distant train, but there are no trains at the bottom of the sea. Played 16 times faster than it was, or you couldn't hear it.",
+  "place": "Pacific",
+  "when": "1997",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Train_%28unidentified_sound%29.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Train_(unidentified_sound).ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "upsweep",
+  "kind": "sound",
+  "title": "Upsweep",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "Rising wails, heard year after year. The origin has not been settled. Played 20 times faster than it was, or you couldn't hear it.",
+  "place": "Pacific",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Upsweep_20%C3%97.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Upsweep_20×.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "whistle",
+  "kind": "sound",
+  "title": "Whistle",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "A lone whistle from the deep. Played 16 times faster than it was, or you couldn't hear it.",
+  "place": "Pacific",
+  "when": "1997",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Whistle_16%C3%97.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whistle_16×.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "whale52",
+  "kind": "sound",
+  "title": "The loneliest whale",
+  "themes": [
+   "spooky",
+   "deep"
+  ],
+  "text": "It calls at 52 hertz, higher than other whales of its kind. Nobody has been sure to have seen it. Played 10 times faster.",
+  "place": "North Pacific",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ak52_10x.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ak52_10x.ogg",
+  "credit": "NOAA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "saturn",
+  "kind": "sound",
+  "title": "Saturn sings",
+  "themes": [
+   "spooky",
+   "space"
+  ],
+  "text": "Radio waves from Saturn's auroras, caught by Cassini and shifted down until we can hear them.",
+  "place": "Saturn",
+  "when": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Saturn_sound2.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saturn_sound2.ogg",
+  "credit": "NASA/JPL/University of Iowa",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "sputnik",
+  "kind": "sound",
+  "title": "Sputnik",
+  "themes": [
+   "space"
+  ],
+  "text": "The beep that started the space age.",
+  "place": "Earth orbit",
+  "when": "1957",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sputnik_beep.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sputnik_beep.ogg",
+  "credit": "NASA",
+  "license": "Public domain",
+  "signal": null
+ },
+ {
+  "id": "golden",
+  "kind": "sound",
+  "title": "A greeting to whoever finds it",
+  "themes": [
+   "space",
+   "spooky"
+  ],
+  "text": "“Hello from the children of planet Earth.” It is on a gold record aboard Voyager.",
+  "place": "Beyond the planets",
+  "when": "1977",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Voyager_Golden_Record_greeting_in_English.ogg",
+  "page": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+  "credit": "Nick Sagan / NASA",
+  "license": "Public domain",
+  "signal": "signal:voyager-1"
+ },
+ {
+  "id": "iss",
+  "kind": "video",
+  "title": "Earth from the space station",
+  "themes": [
+   "space",
+   "high"
+  ],
+  "text": "Live from about 400 km up. A new sunrise about every hour and a half.",
+  "place": "International Space Station",
+  "when": null,
+  "youtube": "fO9e9jnhYK8",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=fO9e9jnhYK8",
+  "credit": "Sen",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "space-coast",
+  "kind": "video",
+  "title": "Where the rockets leave",
+  "themes": [
+   "space"
+  ],
+  "text": "The launch pads in Florida, day and night.",
+  "place": "Cape Canaveral, USA",
+  "when": null,
+  "youtube": "Jm8wRjD3xVA",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=Jm8wRjD3xVA",
+  "credit": "NASASpaceflight",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "starbase",
+  "kind": "video",
+  "title": "Starbase",
+  "themes": [
+   "space"
+  ],
+  "text": "SpaceX's launch site for Starship.",
+  "place": "Texas, USA",
+  "when": null,
+  "youtube": "gef6Hf6l2O4",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=gef6Hf6l2O4",
+  "credit": "LabPadre",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "everest",
+  "kind": "video",
+  "title": "Mount Everest",
+  "themes": [
+   "high"
+  ],
+  "text": "The highest place on Earth, with Lhotse and Ama Dablam beside it.",
+  "place": "Khumbu, Nepal",
+  "when": null,
+  "youtube": "qpI4A3nlfhQ",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=qpI4A3nlfhQ",
+  "credit": "afarTV",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "tre-cime",
+  "kind": "video",
+  "title": "Tre Cime di Lavaredo",
+  "themes": [
+   "high"
+  ],
+  "text": "Three stone towers in the Dolomites.",
+  "place": "Italy",
+  "when": null,
+  "youtube": "i01hobM_hGA",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=i01hobM_hGA",
+  "credit": "Scenari Digitali",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "fuji",
+  "kind": "video",
+  "title": "Mount Fuji",
+  "themes": [
+   "high"
+  ],
+  "text": "The sleeping volcano, seen from the ponds at Oshino.",
+  "place": "Japan",
+  "when": null,
+  "youtube": "PxzwnWh1dKk",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=PxzwnWh1dKk",
+  "credit": "Fujigoko TV",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "levi",
+  "kind": "video",
+  "title": "A fell in the Arctic night",
+  "themes": [
+   "poles",
+   "high"
+  ],
+  "text": "North of the Arctic Circle. In midwinter the sun doesn't rise. Watch for northern lights.",
+  "place": "Levi, Finland",
+  "when": null,
+  "youtube": "90gEv1GWLf4",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=90gEv1GWLf4",
+  "credit": "Antti Palosaari",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "etna",
+  "kind": "video",
+  "title": "Etna",
+  "themes": [
+   "volcanoes",
+   "high"
+  ],
+  "text": "Europe's most active volcano, from several cameras.",
+  "place": "Sicily, Italy",
+  "when": null,
+  "youtube": "EGk3Mr0OshE",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=EGk3Mr0OshE",
+  "credit": "afarTV",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "popocatepetl",
+  "kind": "video",
+  "title": "Popocatépetl",
+  "themes": [
+   "volcanoes",
+   "high"
+  ],
+  "text": "The smoking mountain, not far from Mexico City.",
+  "place": "Mexico",
+  "when": null,
+  "youtube": "LtvUi_SoTJE",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=LtvUi_SoTJE",
+  "credit": "Webcams de México",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "mayon",
+  "kind": "video",
+  "title": "Into Mayon's crater",
+  "themes": [
+   "volcanoes"
+  ],
+  "text": "Zoomed in on the summit of a nearly perfect cone. It can glow at night.",
+  "place": "Philippines",
+  "when": null,
+  "youtube": "ETSUtGmqGlg",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=ETSUtGmqGlg",
+  "credit": "MayonStream Lab",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "santiaguito",
+  "kind": "video",
+  "title": "Santiaguito",
+  "themes": [
+   "volcanoes"
+  ],
+  "text": "A lava dome that has been growing for a century.",
+  "place": "Guatemala",
+  "when": null,
+  "youtube": "NNcvSsw9xbM",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=NNcvSsw9xbM",
+  "credit": "afarTV",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "stars",
+  "kind": "video",
+  "title": "Stars over Lugu Lake",
+  "themes": [
+   "high",
+   "space"
+  ],
+  "text": "A camera aimed at the night sky, far from the city lights.",
+  "place": "China",
+  "when": null,
+  "youtube": "IZtMNAAx0yw",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=IZtMNAAx0yw",
+  "credit": "Sky From Here",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "dive",
+  "kind": "video",
+  "title": "Down on a seamount",
+  "themes": [
+   "deep"
+  ],
+  "text": "A robot explores the deep sea and the scientists talk about what they see. Between dives the screen is empty.",
+  "place": "Wherever the ship is",
+  "when": null,
+  "youtube": null,
+  "channel": "UC1m5LdKP0m64n8nY3NhK6Zg",
+  "page": "https://www.youtube.com/channel/UC1m5LdKP0m64n8nY3NhK6Zg/live",
+  "credit": "Schmidt Ocean Institute",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "reef-honduras",
+  "kind": "video",
+  "title": "At the edge of the reef",
+  "themes": [
+   "deep"
+  ],
+  "text": "Where the coral wall drops into the blue.",
+  "place": "Utila, Honduras",
+  "when": null,
+  "youtube": "1zcIUk66HX4",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=1zcIUk66HX4",
+  "credit": "explore.org",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "kelp",
+  "kind": "video",
+  "title": "The kelp forest",
+  "themes": [
+   "deep"
+  ],
+  "text": "Under the surface off an uninhabited island.",
+  "place": "Anacapa, California",
+  "when": null,
+  "youtube": "hzt7mnCaYig",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=hzt7mnCaYig",
+  "credit": "explore.org",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "reef-hawaii",
+  "kind": "video",
+  "title": "A reef in Hawaii",
+  "themes": [
+   "deep"
+  ],
+  "text": "Coral on black lava, live.",
+  "place": "Hawaii, USA",
+  "when": null,
+  "youtube": "jOp_aAXsYmE",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=jOp_aAXsYmE",
+  "credit": "MEGA Lab",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "red-sea",
+  "kind": "video",
+  "title": "Under the Red Sea",
+  "themes": [
+   "deep"
+  ],
+  "text": "A research reef outside a Saudi university.",
+  "place": "Saudi Arabia",
+  "when": null,
+  "youtube": "ebb-esDdjVw",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=ebb-esDdjVw",
+  "credit": "KAUST",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "coral-city",
+  "kind": "video",
+  "title": "Coral in the harbour",
+  "themes": [
+   "deep",
+   "cities"
+  ],
+  "text": "Wild corals among the cruise ships in Miami.",
+  "place": "Miami, USA",
+  "when": null,
+  "youtube": "7i8ARjIeM2k",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=7i8ARjIeM2k",
+  "credit": "Coral Morphologic",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "tokyo",
+  "kind": "video",
+  "title": "Tokyo from above",
+  "themes": [
+   "cities"
+  ],
+  "text": "The bay and the lights of the world's largest city.",
+  "place": "Japan",
+  "when": null,
+  "youtube": "_k-5U7IeK8g",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=_k-5U7IeK8g",
+  "credit": "Tokyo Views LIVE",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "houston",
+  "kind": "video",
+  "title": "Houston's skyline",
+  "themes": [
+   "cities"
+  ],
+  "text": "Skyscrapers over the plain.",
+  "place": "Texas, USA",
+  "when": null,
+  "youtube": "wUQc3RoLAPs",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=wUQc3RoLAPs",
+  "credit": "ABC13 Houston",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "namib",
+  "kind": "video",
+  "title": "A waterhole in the desert",
+  "themes": [
+   "spooky"
+  ],
+  "text": "One of the driest places on Earth. At night, eyes shine in the dark.",
+  "place": "Namib Desert, Namibia",
+  "when": null,
+  "youtube": "ydYDqZQpim8",
+  "channel": null,
+  "page": "https://www.youtube.com/watch?v=ydYDqZQpim8",
+  "credit": "NamibiaCam",
+  "license": "in YouTube's own player"
+ },
+ {
+  "id": "sun",
+  "kind": "picture",
+  "title": "The Sun right now",
+  "themes": [
+   "space"
+  ],
+  "text": "Ultraviolet light from gas at more than a million degrees, taken within the hour.",
+  "place": "The Sun",
+  "when": null,
+  "src": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0193.jpg",
+  "page": "https://sdo.gsfc.nasa.gov/data/",
+  "credit": "NASA/SDO and the AIA science team",
+  "license": "US public domain",
+  "refresh": 900
+ },
+ {
+  "id": "corona",
+  "kind": "picture",
+  "title": "Around the Sun",
+  "themes": [
+   "space",
+   "spooky"
+  ],
+  "text": "A disc hides the Sun, so its storms show. Now and then a comet falls in.",
+  "place": "1.5 million km away",
+  "when": null,
+  "src": "https://soho.nascom.nasa.gov/data/realtime/c3/1024/latest.jpg",
+  "page": "https://soho.nascom.nasa.gov/data/realtime-images.html",
+  "credit": "ESA/NASA SOHO",
+  "license": "US public domain",
+  "refresh": 900
+ },
+ {
+  "id": "goes",
+  "kind": "picture",
+  "title": "The whole Earth, today",
+  "themes": [
+   "space",
+   "high"
+  ],
+  "text": "From 36 000 km up, minutes ago.",
+  "place": "Geostationary orbit",
+  "when": null,
+  "src": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/1808x1808.jpg",
+  "page": "https://www.star.nesdis.noaa.gov/goes/fulldisk.php?sat=G19",
+  "credit": "NOAA/NESDIS/STAR",
+  "license": "US public domain",
+  "refresh": 600
+ },
+ {
+  "id": "south-pole",
+  "kind": "page",
+  "title": "The South Pole",
+  "themes": [
+   "poles"
+  ],
+  "text": "The station at the bottom of the world takes a new picture every minute and a half, when its satellites are up. In winter it is dark for months.",
+  "place": "Amundsen–Scott Station, Antarctica",
+  "when": null,
+  "page": "https://www.usap.gov/videoclipsandmaps/spwebcam.cfm",
+  "credit": "US Antarctic Program",
+  "license": ""
+ },
+ {
+  "id": "penguins",
+  "kind": "page",
+  "title": "The penguin island",
+  "themes": [
+   "poles"
+  ],
+  "text": "An Adélie colony outside Palmer Station.",
+  "place": "Antarctic Peninsula",
+  "when": null,
+  "page": "https://www.usap.gov/videoclipsandmaps/palwebcam.cfm",
+  "credit": "US Antarctic Program",
+  "license": ""
+ },
+ {
+  "id": "iss-heard",
+  "kind": "satellite",
+  "title": "The space station passes over",
+  "themes": [
+   "space",
+   "spooky"
+  ],
+  "text": "What a volunteer's antenna caught as the station flew by. Often data, sometimes voices.",
+  "place": "Recorded from the ground",
+  "when": null,
+  "norad": 25544,
+  "page": "https://network.satnogs.org/observations/?norad=25544",
+  "credit": "SatNOGS Network",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "id": "ao7-heard",
+  "kind": "satellite",
+  "title": "The satellite that came back",
+  "themes": [
+   "space",
+   "spooky"
+  ],
+  "text": "AO-7 died in 1981 and woke up in 2002. It runs whenever the sun shines on it.",
+  "place": "Recorded from the ground",
+  "when": null,
+  "norad": 7530,
+  "page": "https://network.satnogs.org/observations/?norad=7530",
+  "credit": "SatNOGS Network",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "id": "hfgcs",
+  "kind": "live",
+  "title": "America's doomsday channel",
+  "themes": [
+   "spooky"
+  ],
+  "text": "The US Air Force reads coded orders here to bombers and command posts around the world. Mostly silence, then suddenly a voice and a string of letters.",
+  "place": "US Air Force network",
+  "when": null,
+  "hz": 8992000,
+  "mode": "usb",
+  "page": "https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System",
+  "credit": "Heard through the University of Twente",
+  "license": ""
+ },
+ {
+  "id": "hfgcs-day",
+  "kind": "live",
+  "title": "America's doomsday channel, by day",
+  "themes": [
+   "spooky"
+  ],
+  "text": "The same coded orders on a higher frequency, which carries better in daylight. Be patient.",
+  "place": "US Air Force network",
+  "when": null,
+  "hz": 11175000,
+  "mode": "usb",
+  "page": "https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System",
+  "credit": "Heard through the University of Twente",
+  "license": ""
+ },
+ {
+  "id": "volmet",
+  "kind": "live",
+  "title": "The robot that talks to pilots",
+  "themes": [
+   "spooky",
+   "high"
+  ],
+  "text": "A machine voice from Ireland reads the weather to planes over the Atlantic, all night long.",
+  "place": "Shannon, Ireland",
+  "when": null,
+  "hz": 5505000,
+  "mode": "usb",
+  "page": "https://en.wikipedia.org/wiki/VOLMET",
+  "credit": "Heard through the University of Twente",
+  "license": ""
+ }
+]

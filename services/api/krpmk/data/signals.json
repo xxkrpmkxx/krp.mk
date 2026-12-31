@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "dcf77",
+    "name": "DCF77",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      77500
+    ],
+    "mode": "AM time code with phase modulation",
+    "lat": 50.01556,
+    "lon": 9.01083,
+    "location_name": "Mainflingen, Germany",
+    "location_precision": "exact",
+    "country": "DE",
+    "status": "active",
+    "summary": "The German time signal that sets most radio-controlled clocks in mainland Europe. It has carried full date and time since 1973.",
+    "facts": [
+      "Run for Germany's national metrology institute, PTB, from Mainflingen near Frankfurt.",
+      "The transmitter power is 50 kW, and the official range is about 2000 km.",
+      "The BIPM lists its schedule as continuous."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1959-01-01",
+    "ended": null,
+    "listen_url": "https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77.html",
+    "sources": [
+      {
+        "title": "DCF77 (PTB)",
+        "url": "https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77.html"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "DCF77 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/DCF77"
+      }
+    ]
+  },
+  {
+    "id": "msf",
+    "name": "MSF",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      60000
+    ],
+    "mode": "on-off keyed carrier",
+    "lat": 54.911,
+    "lon": -3.28,
+    "location_name": "Anthorn, Cumbria, United Kingdom",
+    "location_precision": "exact",
+    "country": "GB",
+    "status": "active",
+    "summary": "The British time signal, sent from Anthorn in Cumbria. It covers the United Kingdom and much of northern and western Europe.",
+    "facts": [
+      "The National Physical Laboratory is responsible for the service.",
+      "It is switched off for announced maintenance; the 2026 list included full shutdowns in March, summer, September and December.",
+      "In 2026 NPL's page linked to a UK government call for evidence about who uses the signal and what is needed in future."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1950",
+    "ended": null,
+    "listen_url": "https://www.npl.co.uk/msf-signal",
+    "sources": [
+      {
+        "title": "MSF radio signal (NPL)",
+        "url": "https://www.npl.co.uk/msf-signal"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "Time from NPL (MSF) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Time_from_NPL_(MSF)"
+      },
+      {
+        "title": "Anthorn Radio Station (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Anthorn_Radio_Station"
+      }
+    ]
+  },
+  {
+    "id": "wwv",
+    "name": "WWV",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      2500000,
+      5000000,
+      10000000,
+      15000000,
+      20000000,
+      25000000
+    ],
+    "mode": "AM",
+    "lat": 40.67992,
+    "lon": -105.04031,
+    "location_name": "Fort Collins, Colorado, United States",
+    "location_precision": "exact",
+    "country": "US",
+    "status": "active",
+    "summary": "The US shortwave time station in Colorado, with spoken time, tones and geophysical alerts. It is one of the oldest radio stations still operating.",
+    "facts": [
+      "Power is 10 kW on 5, 10 and 15 MHz and 2.5 kW on 2.5, 20 and 25 MHz.",
+      "Since November 2021 it has sent a scientific test signal at minute 8 of each hour.",
+      "NIST marked its centennial on 1 October 2019."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1919",
+    "ended": null,
+    "listen_url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv",
+    "sources": [
+      {
+        "title": "Radio Station WWV (NIST)",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "WWV (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WWV_(radio_station)"
+      }
+    ]
+  },
+  {
+    "id": "wwvh",
+    "name": "WWVH",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      2500000,
+      5000000,
+      10000000,
+      15000000
+    ],
+    "mode": "AM",
+    "lat": 21.98842,
+    "lon": -159.76425,
+    "location_name": "Kekaha, Kauai, Hawaii, United States",
+    "location_precision": "exact",
+    "country": "US",
+    "status": "active",
+    "summary": "The sister station of WWV, on the Hawaiian island of Kauai. It shares WWV's frequencies but uses different tones.",
+    "facts": [
+      "The site is near Kekaha at Kokole Point.",
+      "Its second ticks are 1200 Hz tones, while WWV uses 1000 Hz.",
+      "In June 2026 NIST reported that the 5 MHz transmitter was running at half power because of an equipment failure."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1948",
+    "ended": null,
+    "listen_url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvh",
+    "sources": [
+      {
+        "title": "Radio Station WWVH (NIST)",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvh"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "WWVH (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WWVH"
+      }
+    ]
+  },
+  {
+    "id": "wwvb",
+    "name": "WWVB",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      60000
+    ],
+    "mode": "pulse width and phase modulation",
+    "lat": 40.67806,
+    "lon": -105.04694,
+    "location_name": "Fort Collins, Colorado, United States",
+    "location_precision": "exact",
+    "country": "US",
+    "status": "active",
+    "summary": "The longwave signal that sets radio-controlled clocks in North America. It shares a site with WWV.",
+    "facts": [
+      "It normally radiates 70 kW.",
+      "A phase-modulated time code was added on 29 October 2012 without disturbing older clocks.",
+      "It broadcasts UTC, and the clocks add their own time zone."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1963-07-04",
+    "ended": null,
+    "listen_url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvb",
+    "sources": [
+      {
+        "title": "Radio Station WWVB (NIST)",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvb"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "WWVB (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/WWVB"
+      }
+    ]
+  },
+  {
+    "id": "chu",
+    "name": "CHU",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      3330000,
+      7850000,
+      14670000
+    ],
+    "mode": "upper sideband with carrier",
+    "lat": 45.294806,
+    "lon": -75.757861,
+    "location_name": "Ottawa, Ontario, Canada",
+    "location_precision": "exact",
+    "country": "CA",
+    "status": "historic",
+    "summary": "Canada's shortwave time station, which announced the time in English and French. It closed on 22 June 2026 after more than a century.",
+    "facts": [
+      "The last time announcement was sent at 14:10 UTC on 22 June 2026.",
+      "It was run by the National Research Council of Canada.",
+      "The research group HamSCI asked Canada to reverse the decision because scientists used the signal to study the ionosphere.",
+      "Lists based on information from early 2026, such as the BIPM's, still include it."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1923",
+    "ended": "2026-06-22",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "CHU (radio station) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/CHU_(radio_station)"
+      },
+      {
+        "title": "HamSCI General Statement on CHU",
+        "url": "https://hamsci.org/CHU"
+      },
+      {
+        "title": "CHU closure on June 22, 2026 (SWLing Post)",
+        "url": "https://swling.com/blog/2026/06/chu-closure-on-june-22-2026/"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bpm",
+    "name": "BPM",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      2500000,
+      5000000,
+      10000000,
+      15000000
+    ],
+    "mode": "AM",
+    "lat": 34.9488778,
+    "lon": 109.5430361,
+    "location_name": "Pucheng, Shaanxi, China",
+    "location_precision": "exact",
+    "country": "CN",
+    "status": "active",
+    "summary": "China's shortwave time signal, on the same frequencies as WWV. It has been received in Europe through the WebSDR in the Netherlands.",
+    "facts": [
+      "5 and 10 MHz run all day; 2.5 and 15 MHz follow a schedule.",
+      "Its UTC ticks are sent 20 milliseconds early.",
+      "It also sends UT1, a time scale tied to the Earth's rotation, for a few minutes each half hour."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "BPM (time service) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/BPM_(time_service)"
+      }
+    ]
+  },
+  {
+    "id": "rwm",
+    "name": "RWM",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      4996000,
+      9996000,
+      14996000
+    ],
+    "mode": "CW",
+    "lat": null,
+    "lon": null,
+    "location_name": "Moscow region, Russia",
+    "location_precision": "unknown",
+    "country": "RU",
+    "status": "active",
+    "summary": "A Russian time and frequency station that sends bare carriers and pulses, with no voice. It sits just below the frequencies of WWV.",
+    "facts": [
+      "The three frequencies run at the same time.",
+      "It identifies itself in Morse at 9 and 39 minutes past the hour.",
+      "It marks seconds and minutes but does not send the time of day.",
+      "The BIPM still listed it on information gathered in February-March 2026.",
+      "Sources disagree on the site: the BIPM gives 56°44'N 37°38'E and Wikipedia 55°43'N 38°12'E, so no position is given here."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": "http://websdr.ewi.utwente.nl:8901/?tune=9996cw",
+    "sources": [
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "RWM (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/RWM"
+      }
+    ]
+  },
+  {
+    "id": "jjy",
+    "name": "JJY",
+    "kind": "time-signal",
+    "frequencies_hz": [
+      40000,
+      60000
+    ],
+    "mode": "pulse-width time code",
+    "lat": 37.3725,
+    "lon": 140.84889,
+    "location_name": "Mount Otakadoya, Fukushima, Japan (40 kHz site)",
+    "location_precision": "exact",
+    "country": "JP",
+    "status": "active",
+    "summary": "Japan's time signal, sent from two mountain sites on different frequencies. It sets radio-controlled clocks across Japan.",
+    "facts": [
+      "40 kHz comes from Mount Otakadoya and 60 kHz from Mount Hagane.",
+      "The 40 kHz site was evacuated in March 2011 because it is close to the Fukushima Daiichi plant, and returned the following month.",
+      "JJY was a shortwave station from 1940 until 31 March 2001. The start date here is for the longwave service."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1999-06-10",
+    "ended": null,
+    "listen_url": "https://jjy.nict.go.jp/jjy/index-e.html",
+    "sources": [
+      {
+        "title": "JJY (NICT)",
+        "url": "https://jjy.nict.go.jp/jjy/index-e.html"
+      },
+      {
+        "title": "BIPM Annual Report on Time Activities 2025: Time signals",
+        "url": "https://webtai.bipm.org/ftp/pub/tai/annual-reports/bipm-annual-report/TIMESIGNALS/timesignals_2025.pdf"
+      },
+      {
+        "title": "JJY (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/JJY"
+      }
+    ]
+  },
+  {
+    "id": "saq-grimeton",
+    "name": "SAQ Grimeton",
+    "kind": "historic",
+    "frequencies_hz": [
+      17200
+    ],
+    "mode": "CW",
+    "lat": 57.114,
+    "lon": 12.404389,
+    "location_name": "Grimeton, Varberg, Sweden",
+    "location_precision": "exact",
+    "country": "SE",
+    "status": "intermittent",
+    "summary": "A Swedish longwave telegraph station from the 1920s with a working mechanical transmitter. It is a World Heritage Site and still goes on air a few times a year.",
+    "facts": [
+      "Its Alexanderson alternator is the only one of its kind still working.",
+      "It began traffic with America on 1 December 1924 and was formally opened by King Gustaf V on 2 July 1925.",
+      "UNESCO listed it in 2004.",
+      "In 2026 it transmitted on Alexanderson Day, on UN Day (24 October) and on Christmas Eve.",
+      "The Alexander association collects listener reports and shows them on an interactive map."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1924-12-01",
+    "ended": null,
+    "listen_url": "https://alexander.n.se/en/",
+    "sources": [
+      {
+        "title": "The Alexander association, Grimeton SAQ",
+        "url": "https://alexander.n.se/en/"
+      },
+      {
+        "title": "The Radio Station SAQ Grimeton (Alexander association)",
+        "url": "https://alexander.n.se/en/the-radio-station-saq-grimeton/"
+      },
+      {
+        "title": "Grimeton Radio Station, Varberg (UNESCO)",
+        "url": "https://whc.unesco.org/en/list/1134/"
+      },
+      {
+        "title": "Grimeton Radio Station (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Varberg_Radio_Station"
+      }
+    ]
+  },
+  {
+    "id": "the-buzzer",
+    "name": "The Buzzer (UVB-76)",
+    "kind": "military-marker",
+    "frequencies_hz": [
+      4625000
+    ],
+    "mode": "upper sideband with carrier",
+    "lat": null,
+    "lon": null,
+    "location_name": "Russia, transmitter sites not officially confirmed",
+    "location_precision": "unknown",
+    "country": "RU",
+    "status": "active",
+    "summary": "A Russian shortwave station that repeats a short buzz day and night. Now and then a live voice reads a coded message in Russian.",
+    "facts": [
+      "The buzz lasts about 1.2 seconds and repeats roughly 21-34 times a minute.",
+      "The name UVB-76 comes from a wrong transcription of the callsign UZB-76.",
+      "The main callsign has changed several times; NZhTI has been used since 30 December 2020.",
+      "Voice messages follow fixed formats of callsigns, code words and digits.",
+      "Background conversations have been heard, which suggests an open microphone beside the sound source.",
+      "No official explanation of the station has been published."
+    ],
+    "unverified": [
+      "Best-supported explanation: a military command network for the Leningrad Military District. The radio monitoring group Priyom states this as its finding, but Russia has not confirmed it.",
+      "Monitors place its control near Saint Petersburg, with transmitters near Saint Petersburg and Moscow. This is not officially confirmed.",
+      "The claim that it belongs to the \"Dead Hand\" nuclear system has no evidence behind it. The station has stopped many times without consequence.",
+      "Reports that it was first heard in the 1970s come from listeners, and the exact start date is unknown."
+    ],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": "http://websdr.ewi.utwente.nl:8901/?tune=4625usb",
+    "sources": [
+      {
+        "title": "UVB-76 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/UVB-76"
+      },
+      {
+        "title": "The Buzzer (Priyom.org)",
+        "url": "https://priyom.org/military-stations/russia/the-buzzer"
+      }
+    ]
+  },
+  {
+    "id": "the-pip",
+    "name": "The Pip",
+    "kind": "military-marker",
+    "frequencies_hz": [
+      5448000,
+      3756000
+    ],
+    "mode": null,
+    "lat": 47.29944,
+    "lon": 39.67361,
+    "location_name": "Rostov-on-Don, Russia (hub position given by Priyom)",
+    "location_precision": "approximate",
+    "country": "RU",
+    "status": "active",
+    "summary": "A Russian shortwave station that repeats a short beep about 50 times a minute. Coded voice messages sometimes interrupt it.",
+    "facts": [
+      "5448 kHz is used by day and 3756 kHz by night.",
+      "Listeners first recorded the beep in 1986.",
+      "Some messages start with the code JVB1.",
+      "A voice message was recorded on 18 August 2026."
+    ],
+    "unverified": [
+      "Monitors describe it as a command network for Russia's Southern Military District. The purpose has not been officially explained.",
+      "It is often linked to The Buzzer and to a third station, The Squeaky Wheel, because their formats are similar."
+    ],
+    "norad_id": null,
+    "started": "1986",
+    "ended": null,
+    "listen_url": "http://websdr.ewi.utwente.nl:8901/?tune=5448usb",
+    "sources": [
+      {
+        "title": "The Pip (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/The_Pip"
+      },
+      {
+        "title": "The Pip (Priyom.org)",
+        "url": "https://priyom.org/military-stations/russia/the-pip"
+      }
+    ]
+  },
+  {
+    "id": "hm01",
+    "name": "HM01",
+    "kind": "number-station",
+    "frequencies_hz": [
+      9065000,
+      9155000,
+      9240000,
+      9330000,
+      10345000,
+      10715000,
+      10860000,
+      11435000,
+      11462000,
+      11530000,
+      11635000,
+      12180000,
+      13435000,
+      14375000,
+      16180000,
+      17480000
+    ],
+    "mode": "AM voice and digital data",
+    "lat": null,
+    "lon": null,
+    "location_name": "Cuba, exact site unconfirmed",
+    "location_precision": "unknown",
+    "country": "CU",
+    "status": "intermittent",
+    "summary": "A Cuban number station that mixed a spoken number list with bursts of digital data. It has been off regular air since its transmitter failed in August 2024.",
+    "facts": [
+      "It was first heard on 17 November 2012.",
+      "The data bursts carry small computer files in a format borrowed from amateur radio.",
+      "Its usual transmitter broke down on 23 August 2024.",
+      "A few seconds of it leaked into Radio Habana Cuba broadcasts as late as February 2026."
+    ],
+    "unverified": [
+      "Priyom gives Bejucal, south of Havana, as the site but marks it as unconfirmed.",
+      "It is attributed to Cuban intelligence. The content of the files has not been identified.",
+      "Repairs at Radio Habana Cuba may allow a return. Priyom called this possible, not certain, in May 2026."
+    ],
+    "norad_id": null,
+    "started": "2012-11-17",
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "HM01 (Priyom.org)",
+        "url": "https://priyom.org/number-stations/digital/hm01"
+      }
+    ]
+  },
+  {
+    "id": "lincolnshire-poacher",
+    "name": "Lincolnshire Poacher",
+    "kind": "number-station",
+    "frequencies_hz": [
+      5422000,
+      5746000,
+      6485000,
+      6900000,
+      6959000,
+      7337000,
+      7755000,
+      8464000,
+      9251000,
+      10426000,
+      11545000,
+      12603000,
+      13375000,
+      14487000,
+      15682000,
+      16084000,
+      16475000
+    ],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "RAF Akrotiri, Cyprus, according to amateur direction finding",
+    "location_precision": "unknown",
+    "country": "CY",
+    "status": "historic",
+    "summary": "A famous number station named after the English folk tune it played before each message. A recorded female voice then read groups of five digits.",
+    "facts": [
+      "Each broadcast lasted about 45 minutes and held 200 number groups.",
+      "The last digit of each group was spoken at a higher pitch.",
+      "The last recorded transmission was on 2 July 2008."
+    ],
+    "unverified": [
+      "It is widely believed to have been run by the British Secret Intelligence Service, but no government has confirmed this.",
+      "The messages were probably meant for agents abroad and enciphered with one-time pads.",
+      "It is thought to have started in the early to mid 1970s."
+    ],
+    "norad_id": null,
+    "started": null,
+    "ended": "2008-07-02",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "E03 Lincolnshire Poacher (Priyom.org)",
+        "url": "https://priyom.org/number-stations/english/e03"
+      },
+      {
+        "title": "Lincolnshire Poacher (numbers station) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lincolnshire_Poacher_(numbers_station)"
+      }
+    ]
+  },
+  {
+    "id": "ibp-beacons",
+    "name": "NCDXF/IARU beacon network",
+    "kind": "beacon",
+    "frequencies_hz": [
+      14100000,
+      18110000,
+      21150000,
+      24930000,
+      28200000
+    ],
+    "mode": "CW",
+    "lat": null,
+    "lon": null,
+    "location_name": "18 sites worldwide",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "Eighteen amateur beacons around the world take turns on five shared frequencies. Hearing which ones get through shows where shortwave is open right now.",
+    "facts": [
+      "Each beacon sends once per band every three minutes, day and night.",
+      "A transmission is the callsign in Morse followed by four one-second dashes.",
+      "Power falls from 100 W to 10 W, 1 W and finally 0.1 W, so you can judge how strong the path is.",
+      "The first beacon started in Northern California in 1979.",
+      "Single beacons can be off air; the project page shows their status."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": "1979",
+    "ended": null,
+    "listen_url": "http://websdr.ewi.utwente.nl:8901/?tune=14100cw",
+    "sources": [
+      {
+        "title": "NCDXF/IARU International Beacon Project",
+        "url": "https://www.ncdxf.org/beacon/"
+      },
+      {
+        "title": "International Beacon Project (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/International_Beacon_Project"
+      }
+    ]
+  },
+  {
+    "id": "hydrogen-21cm",
+    "name": "Hydrogen line (21 cm)",
+    "kind": "natural",
+    "frequencies_hz": [
+      1420405752
+    ],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Interstellar space",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "A faint natural radio signal from hydrogen atoms throughout space. It let astronomers map the spiral shape of the Milky Way.",
+    "facts": [
+      "The precise frequency is 1420.405751768 MHz, a wavelength of about 21.1 cm.",
+      "H. van de Hulst predicted it in 1944, and Ewen and Purcell first observed it in 1951.",
+      "It passes through dust clouds that block visible light."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Hydrogen line (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Hydrogen_line"
+      }
+    ]
+  },
+  {
+    "id": "wow-signal",
+    "name": "Wow! signal",
+    "kind": "historic",
+    "frequencies_hz": [
+      1420455600,
+      1420726000
+    ],
+    "mode": null,
+    "lat": 40.2511,
+    "lon": -83.0492,
+    "location_name": "Big Ear radio telescope, Delaware, Ohio (receiving site)",
+    "location_precision": "exact",
+    "country": "US",
+    "status": "historic",
+    "summary": "A strong, narrow radio signal picked up once by the Big Ear telescope in Ohio on 15 August 1977. Despite many searches it has never been heard again.",
+    "facts": [
+      "It lasted for the whole 72 seconds that the telescope could see that point in the sky.",
+      "Jerry Ehman circled the code 6EQUJ5 on the printout and wrote \"Wow!\". The code shows signal strength over time and is not a message.",
+      "Two frequencies are listed because the value was revised: Ehman gave 1420.4556 MHz in 1998, and a 2025 re-analysis gave 1420.726 MHz.",
+      "No explanation has been confirmed."
+    ],
+    "unverified": [
+      "A 2025 study favours a natural origin, such as a sudden brightening of a cold hydrogen cloud. This is not proven.",
+      "A transmission from another civilisation has been suggested, but there is no supporting evidence beyond the single event.",
+      "A 2017 proposal that comets caused it has been discredited."
+    ],
+    "norad_id": null,
+    "started": "1977-08-15",
+    "ended": "1977-08-15",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Wow! signal (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Wow!_signal"
+      },
+      {
+        "title": "Arecibo Wow! II (arXiv:2508.10657)",
+        "url": "https://arxiv.org/abs/2508.10657v1"
+      },
+      {
+        "title": "Ohio State University Radio Observatory (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Ohio_State_University_Radio_Observatory"
+      }
+    ]
+  },
+  {
+    "id": "iss-amateur-radio",
+    "name": "ISS amateur radio",
+    "kind": "satellite",
+    "frequencies_hz": [
+      145800000,
+      145825000,
+      437550000,
+      437800000,
+      437825000
+    ],
+    "mode": "FM",
+    "lat": null,
+    "lon": null,
+    "location_name": "Low Earth orbit",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "intermittent",
+    "summary": "Amateur radio on board the International Space Station. Voice contacts with schools and slow-scan pictures can be received with simple equipment when it passes overhead.",
+    "facts": [
+      "The worldwide voice downlink is 145.800 MHz.",
+      "On 22 December 2026 the Columbus radio was working as a voice repeater with its downlink on 437.800 MHz.",
+      "The same report listed packet radio on 437.825 MHz.",
+      "The first amateur contacts from the station were made in November 2000.",
+      "The radios are switched off during spacewalks and some other work."
+    ],
+    "unverified": [],
+    "norad_id": 25544,
+    "started": "2000-11-12",
+    "ended": null,
+    "listen_url": "https://www.ariss.org/current-status-of-iss-stations.html",
+    "sources": [
+      {
+        "title": "Contact the ISS (ARISS)",
+        "url": "https://www.ariss.org/contact-the-iss.html"
+      },
+      {
+        "title": "Current Status of ISS Stations (ARISS)",
+        "url": "https://www.ariss.org/current-status-of-iss-stations.html"
+      },
+      {
+        "title": "Amateur Radio on the International Space Station (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Amateur_Radio_on_the_International_Space_Station"
+      },
+      {
+        "title": "International Space Station (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+      }
+    ]
+  },
+  {
+    "id": "ao-7",
+    "name": "AMSAT-OSCAR 7",
+    "kind": "satellite",
+    "frequencies_hz": [
+      29502000,
+      145975000
+    ],
+    "mode": "CW and SSB",
+    "lat": null,
+    "lon": null,
+    "location_name": "Low Earth orbit",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "intermittent",
+    "summary": "An amateur satellite from 1974 that came back to life after two decades of silence. It is described as the oldest satellite still working.",
+    "facts": [
+      "It fell silent in 1981 when its battery failed and was heard again on 21 June 2002.",
+      "The failed battery later stopped short-circuiting, so it now runs directly on its solar panels and only in sunlight.",
+      "The listed frequencies are its telemetry beacons. Its relays send at 29.4-29.5 MHz or 145.925-145.975 MHz."
+    ],
+    "unverified": [],
+    "norad_id": 7530,
+    "started": "1974-11-15",
+    "ended": null,
+    "listen_url": "https://www.amsat.org/status/",
+    "sources": [
+      {
+        "title": "AO-7 (AMSAT)",
+        "url": "https://www.amsat.org/two-way-satellites/ao-7/"
+      },
+      {
+        "title": "AMSAT-OSCAR 7 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/AMSAT-OSCAR_7"
+      }
+    ]
+  },
+  {
+    "id": "meteor-m2-4",
+    "name": "Meteor-M No. 2-4",
+    "kind": "satellite",
+    "frequencies_hz": [
+      137900000
+    ],
+    "mode": "LRPT",
+    "lat": null,
+    "lon": null,
+    "location_name": "Sun-synchronous orbit",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "A Russian weather satellite that sends live pictures of the Earth without encryption. Hobbyists receive them with a simple antenna and a low-cost receiver.",
+    "facts": [
+      "It was launched on 29 February 2024 from Vostochny.",
+      "137.1 MHz is the backup frequency.",
+      "Its sister satellite Meteor-M No. 2-3 also sends on 137.9 MHz, although its antenna did not deploy correctly.",
+      "Free software such as SatDump decodes the pictures."
+    ],
+    "unverified": [],
+    "norad_id": 59051,
+    "started": "2024-02-29",
+    "ended": null,
+    "listen_url": "https://usradioguy.com/meteor-satellite/",
+    "sources": [
+      {
+        "title": "Meteor-M No.2-4 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Meteor-M_No.2-4"
+      },
+      {
+        "title": "LRPT (Signal Identification Wiki)",
+        "url": "https://www.sigidwiki.com/wiki/Low_Rate_Picture_Transmission_(LRPT)"
+      },
+      {
+        "title": "Meteor M2 series status (USRadioguy)",
+        "url": "https://usradioguy.com/meteor-satellite/"
+      },
+      {
+        "title": "Meteor-M2 orbital elements (CelesTrak)",
+        "url": "https://celestrak.org/NORAD/elements/gp.php?NAME=METEOR-M2&FORMAT=TLE"
+      }
+    ]
+  },
+  {
+    "id": "noaa-apt",
+    "name": "NOAA weather pictures (APT)",
+    "kind": "historic",
+    "frequencies_hz": [
+      137100000,
+      137620000,
+      137912500
+    ],
+    "mode": "APT",
+    "lat": null,
+    "lon": null,
+    "location_name": "Polar orbit",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "historic",
+    "summary": "The American satellites NOAA-15, NOAA-18 and NOAA-19 sent live weather pictures on 137 MHz. All three were retired during the summer of 2025.",
+    "facts": [
+      "NOAA-18 was retired on 6 June 2025, NOAA-19 on 13 August and NOAA-15 on 19 August.",
+      "NOAA-15 used 137.620 MHz, NOAA-18 137.9125 MHz and NOAA-19 137.100 MHz."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": "2025-08-19",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "POES status, decommissioned (NOAA OSPO)",
+        "url": "https://www.ospo.noaa.gov/operations/poes/status.html"
+      }
+    ]
+  },
+  {
+    "id": "schumann-resonances",
+    "name": "Schumann resonances",
+    "kind": "natural",
+    "frequencies_hz": [
+      8,
+      14,
+      20,
+      26,
+      33
+    ],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Global",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "Very slow natural waves in the space between the ground and the ionosphere, kept going by lightning around the world. They are far below what normal radios can tune.",
+    "facts": [
+      "The measured peaks are near 7.83, 14.1, 20.3, 26.3 and 32.5 Hz. The frequency list here is rounded to whole hertz.",
+      "Winfried Otto Schumann predicted them mathematically in 1952.",
+      "Researchers use them to follow lightning activity worldwide."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Schumann resonances (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Schumann_resonances"
+      }
+    ]
+  },
+  {
+    "id": "whistlers",
+    "name": "Whistlers",
+    "kind": "natural",
+    "frequencies_hz": [
+      3000,
+      5000
+    ],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Global",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "intermittent",
+    "summary": "Falling tones created when radio energy from lightning travels along the Earth's magnetic field. A suitable VLF receiver turns them directly into sound.",
+    "facts": [
+      "They range from about 1 to 30 kHz and are usually strongest at 3-5 kHz, the range listed here.",
+      "Low frequencies travel more slowly, which is why the tone falls.",
+      "Heinrich Barkhausen gave the first clear description in 1919.",
+      "Voyager 1 and 2 detected similar signals near Jupiter."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Whistler (radio) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Whistler_(radio)"
+      }
+    ]
+  },
+  {
+    "id": "duga-woodpecker",
+    "name": "Duga radar, the \"Russian Woodpecker\"",
+    "kind": "historic",
+    "frequencies_hz": [
+      7000000,
+      19000000
+    ],
+    "mode": "pulsed radar",
+    "lat": 51.3052944,
+    "lon": 30.0659306,
+    "location_name": "Chernobyl-2, Ukraine (receiver site)",
+    "location_precision": "exact",
+    "country": "UA",
+    "status": "historic",
+    "summary": "A huge Soviet radar built to spot missile launches beyond the horizon. Its tapping noise disturbed shortwave listeners all over the world.",
+    "facts": [
+      "It operated from July 1976 to December 1989.",
+      "It usually sent ten pulses a second.",
+      "A 1988 US study measured it between 7 and 19 MHz; those limits are the two frequencies listed.",
+      "The receiver stood near Chernobyl, and the transmitter was about 60 km away near Liubech. A second system stood in eastern Siberia.",
+      "The antenna near Chernobyl is a protected monument in Ukraine."
+    ],
+    "unverified": [
+      "Before its purpose was known, people speculated about mind control and weather modification. Nothing supports those ideas."
+    ],
+    "norad_id": null,
+    "started": "1976",
+    "ended": "1989",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Duga radar (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Duga_radar"
+      }
+    ]
+  },
+  {
+    "id": "voyager-1",
+    "name": "Voyager 1 downlink",
+    "kind": "deep-space",
+    "frequencies_hz": [
+      8415000000,
+      2295000000
+    ],
+    "mode": "PSK telemetry",
+    "lat": null,
+    "lon": null,
+    "location_name": "Interstellar space",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "The radio signal from the most distant spacecraft, now just over one light-day away. NASA receives it with the large antennas of its Deep Space Network.",
+    "facts": [
+      "It was launched on 5 September 1977.",
+      "Its X-band downlink is at about 8415 MHz and its S-band downlink at about 2295 MHz.",
+      "It stopped sending data on 14 November 2026, although its carrier signal continued.",
+      "Engineering data returned on 8 December and science data on 19 December 2026."
+    ],
+    "unverified": [],
+    "norad_id": 10321,
+    "started": "1977-09-05",
+    "ended": null,
+    "listen_url": "https://eyes.nasa.gov/apps/dsn-now/dsn.html",
+    "sources": [
+      {
+        "title": "Voyager 1 Returns Science Data to Earth Again (NASA, 22 December 2026)",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+      },
+      {
+        "title": "Voyager Telecommunications, DESCANSO (JPL)",
+        "url": "https://descanso.jpl.nasa.gov/DPSummary/Descanso4--Voyager_new.pdf"
+      },
+      {
+        "title": "Voyager 1 (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1"
+      }
+    ]
+  },
+  {
+    "id": "lro",
+    "name": "Lunar Reconnaissance Orbiter",
+    "kind": "deep-space",
+    "frequencies_hz": [
+      2271200000,
+      25650000000
+    ],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Lunar orbit",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "A NASA spacecraft that has mapped the Moon since 2009. It uses one link for tracking and control and a faster one for science data.",
+    "facts": [
+      "It was launched on 18 June 2009.",
+      "NASA calls it the longest-lived lunar orbiting mission.",
+      "The S-band transmitter works at 2271.2 MHz and the Ka-band transmitter at 25.65 GHz."
+    ],
+    "unverified": [],
+    "norad_id": 35315,
+    "started": "2009-06-18",
+    "ended": null,
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Lunar Reconnaissance Orbiter (NASA)",
+        "url": "https://science.nasa.gov/mission/lro/"
+      },
+      {
+        "title": "LRO Radio Science Subsystem description (NASA PDS)",
+        "url": "https://pds.nasa.gov/data/pds3/backup/201501-glmmmmmopr/lroRss/zzold/inst.cat"
+      },
+      {
+        "title": "Lunar Reconnaissance Orbiter (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+      }
+    ]
+  },
+  {
+    "id": "bbc-radio4-longwave",
+    "name": "BBC Radio 4 on longwave",
+    "kind": "historic",
+    "frequencies_hz": [
+      198000
+    ],
+    "mode": "AM",
+    "lat": 52.296667,
+    "lon": -2.105278,
+    "location_name": "Droitwich, Worcestershire, United Kingdom",
+    "location_precision": "exact",
+    "country": "GB",
+    "status": "historic",
+    "summary": "The BBC's national speech station on longwave. It ended in June 2026, closing almost 92 years of longwave radio in the United Kingdom.",
+    "facts": [
+      "Radio 4 left longwave on 27 June 2026, ending with the Shipping Forecast and the national anthem.",
+      "A placeholder message followed until the Droitwich transmitter was switched off on 30 June 2026.",
+      "The frequency was 200 kHz until 1988."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": "2026-06-30",
+    "listen_url": null,
+    "sources": [
+      {
+        "title": "Droitwich Transmitting Station (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Droitwich_Transmitting_Station"
+      },
+      {
+        "title": "Longwave (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Longwave"
+      }
+    ]
+  },
+  {
+    "id": "kiwisdr",
+    "name": "KiwiSDR public receivers",
+    "kind": "receiver",
+    "frequencies_hz": [],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Worldwide",
+    "location_precision": "unknown",
+    "country": null,
+    "status": "active",
+    "summary": "A network of small internet-connected receivers that owners around the world open to the public. You tune them from a web browser without any equipment of your own.",
+    "facts": [
+      "Each receiver covers about 10 kHz to 30 MHz.",
+      "Up to eight people can use one receiver at the same time, each on their own frequency.",
+      "Whether a receiver is public, and how many channels it shares, is up to its owner."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": "http://kiwisdr.com/",
+    "sources": [
+      {
+        "title": "KiwiSDR",
+        "url": "http://kiwisdr.com/"
+      },
+      {
+        "title": "KiwiSDR operating information",
+        "url": "http://kiwisdr.com/info/"
+      }
+    ]
+  },
+  {
+    "id": "websdr-twente",
+    "name": "WebSDR at the University of Twente",
+    "kind": "receiver",
+    "frequencies_hz": [],
+    "mode": null,
+    "lat": null,
+    "lon": null,
+    "location_name": "Enschede, Netherlands",
+    "location_precision": "unknown",
+    "country": "NL",
+    "status": "active",
+    "summary": "A public shortwave receiver in the Netherlands that many people can tune at once from a web browser. It is a good first stop for hearing shortwave signals.",
+    "facts": [
+      "It started in 2008 as the first WebSDR site ever.",
+      "It was off for more than a year and a half and returned in July 2012.",
+      "It uses a very small active antenna on top of a 20 m high building."
+    ],
+    "unverified": [],
+    "norad_id": null,
+    "started": null,
+    "ended": null,
+    "listen_url": "http://websdr.ewi.utwente.nl:8901/",
+    "sources": [
+      {
+        "title": "Wide-band WebSDR, University of Twente",
+        "url": "http://websdr.ewi.utwente.nl:8901/"
+      },
+      {
+        "title": "WebSDR.org",
+        "url": "http://websdr.ewi.utwente.nl/org/"
+      }
+    ]
+  }
+]

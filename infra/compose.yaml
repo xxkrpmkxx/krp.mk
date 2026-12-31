@@ -1,0 +1,16 @@
+# docker compose -f infra/compose.yaml up --build, then open http://127.0.0.1:47808
+services:
+  krpmk:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    # This computer only. There are no user accounts, so think before opening it to a network.
+    ports: ["127.0.0.1:47808:47808"]
+    volumes: ["krpmk:/data"]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  krpmk:

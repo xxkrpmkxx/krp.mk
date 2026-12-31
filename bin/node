@@ -1,0 +1,4 @@
+#!/bin/bash
+# Runs npm and node, from mise when the desktop's own node comes without npm.
+npm --version >/dev/null 2>&1 && exec "$@"
+exec mise x node@24 -- "$@"
