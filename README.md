@@ -26,9 +26,12 @@ It runs on your own computer, works without an account or an API key (a few extr
 Needs `uv`, and Node 24 with npm (or `mise`, which fetches it) to build.
 
 ```bash
+git clone https://github.com/xxkrpmkxx/krp.mk && cd krp.mk
 bin/install          # into ~/.local, then find KRP.MK in the app launcher
 bin/uninstall        # takes it away; what you saved stays
 ```
+
+For a button in the Omarchy bar, see [omarchy-krpmk](https://github.com/xxkrpmkxx/omarchy-krpmk).
 
 `krpmk` starts a local server and opens a window. The server stops by itself 15 minutes after the last window closes. `krpmk stop` stops it now, and `krpmk status` says whether it runs.
 
